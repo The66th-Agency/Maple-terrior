@@ -107,7 +107,7 @@
   <url><loc>https://mapleterroir.com/blog/best-organic-maple-syrup</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/blog/best-maple-syrup-for-baking</loc><lastmod>2026-11-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/blog/best-maple-syrup-for-pancakes-and-waffles</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
-  <url><loc>https://mapleterroir.com/blog/best-maple-syrup-for-coffee</loc><lastmod>2026-11-23</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mapleterroir.com/blog/best-maple-syrup-for-coffee</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/locations-we-serve/canada/buy-maple-syrup-ottawa</loc><lastmod>2026-11-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/locations-we-serve/canada/buy-maple-syrup-edmonton</loc><lastmod>2026-11-22</lastmod><priority>0.7</priority></url>
   <url>
@@ -397,12 +397,17 @@
   </url>
   <url>
     <loc>https://mapleterroir.com/blog/best-maple-syrup-for-tea</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://mapleterroir.com/blog/maple-syrup-cocktails</loc>
     <lastmod>2026-11-23</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mapleterroir.com/blog/ceylon-tea-guide</loc>
+    <lastmod>2026-11-29</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
