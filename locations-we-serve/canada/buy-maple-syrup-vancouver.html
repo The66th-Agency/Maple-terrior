@@ -8,16 +8,16 @@
   <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
   <title>Buy Maple Syrup in Vancouver | Maple Terroir</title>
-  <meta name="description" content="Buy single-origin maple syrup in Vancouver from $14.99 a bottle. Free pickup at 9291 Shaughnessy Street, usually ready in 24 hours.">
+  <meta name="description" content="Where to buy maple syrup in Vancouver: Golden organic and Dark maple leaf bottles from $14.99, or pick them up at 9291 Shaughnessy Street.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mapleterroir.com/locations-we-serve/canada/buy-maple-syrup-vancouver">
   <meta property="og:title" content="Buy Maple Syrup in Vancouver | Maple Terroir">
-  <meta property="og:description" content="Buy single-origin maple syrup in Vancouver from $14.99 a bottle. Free pickup at 9291 Shaughnessy Street, usually ready in 24 hours.">
+  <meta property="og:description" content="Where to buy maple syrup in Vancouver: Golden organic and Dark maple leaf bottles from $14.99, or pick them up at 9291 Shaughnessy Street.">
   <meta property="og:image" content="https://mapleterroir.com/assets/images/cities/vancouver-pickup.webp">
   <meta property="og:image:alt" content="Real Canadian maple syrup bottle available in Vancouver from Maple Terroir">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Buy Maple Syrup in Vancouver | Maple Terroir">
-  <meta name="twitter:description" content="Buy single-origin maple syrup in Vancouver from $14.99 a bottle. Free pickup at 9291 Shaughnessy Street, usually ready in 24 hours.">
+  <meta name="twitter:description" content="Where to buy maple syrup in Vancouver: Golden organic and Dark maple leaf bottles from $14.99, or pick them up at 9291 Shaughnessy Street.">
   <meta name="twitter:image" content="https://mapleterroir.com/assets/images/cities/vancouver-pickup.webp">
   <script type="application/ld+json">
   {
@@ -39,7 +39,6 @@
       "addressRegion": "BC",
       "addressCountry": "CA"
     },
-    "openingHours": "Mo-Fr 10:00-15:00",
     "priceRange": "$$"
   }
   </script>
@@ -51,18 +50,18 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Can I pick up maple syrup in Vancouver?",
+      "name": "Where can I buy maple syrup in Vancouver?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Order on mapleterroir.com, choose local pickup at checkout, and collect the order at 9291 Shaughnessy Street, Vancouver. We charge nothing for pickup on any order, and the checkout lists pickup orders as usually ready in 24 hours."
+        "text": "Here, on mapleterroir.com. Add your bottles to the cart, choose local pickup at checkout, and collect the order at 9291 Shaughnessy Street, Vancouver. Every bottle comes from a single farm in the Appalachian Mountains of Quebec."
       }
     },
     {
       "@type": "Question",
-      "name": "Where can I buy maple syrup in Vancouver?",
+      "name": "Is your maple syrup 100% pure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Online at mapleterroir.com, and you can collect the order free at our location on Shaughnessy Street. We source all of our syrup from a single farm in the Appalachian Mountains of Quebec."
+        "text": "Yes. Both grades are pure maple syrup with nothing added, no preservatives and no coloring, and both are Canada Grade A. The Golden organic syrup is also certified by Ecocert, Canada Organic and USDA Organic."
       }
     },
     {
@@ -83,10 +82,18 @@
     },
     {
       "@type": "Question",
+      "name": "Where can I buy maple butter in Vancouver?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our Organic Maple Cream Butter is $11.99 for a 160 g jar. It is pure maple syrup boiled and whipped smooth, with nothing added. Add it to the same order and collect it on Shaughnessy Street."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Can I buy maple syrup by the case in Vancouver?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Buy a 12-pack of any of our syrups and you save 10 percent, or buy a 24-pack and you save 15 percent. Twelve bottles of the Organic Pure Maple Syrup cost $162, or $13.50 each. You can collect a case free on Shaughnessy Street. For a larger or custom order, email info@mapleterroir.com."
+        "text": "Yes. Buy a 12-pack of any of our syrups and you save 10 percent, or buy a 24-pack and you save 15 percent. Twelve bottles of the Organic Pure Maple Syrup cost $162, or $13.50 each. You can collect a case on Shaughnessy Street. For a larger or custom order, email info@mapleterroir.com."
       }
     }
   ]
@@ -130,6 +137,81 @@
     .accordion-content.open { max-height: 500px; }
     .accordion-icon { transition: transform 0.3s cubic-bezier(0.32, 0.72, 0, 1); }
     .accordion-icon.open { transform: rotate(180deg); }
+    /* HERO BUY ROW: the two grades with price and add button in the first screen */
+    .vb-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; max-width: 640px; }
+    .vb-chip { display: flex; align-items: center; gap: 12px; padding: 8px 8px 8px 8px; border-radius: 1.25rem; background: rgba(253,251,247,0.94); color: #1A1714; box-shadow: 0 12px 32px -16px rgba(0,0,0,0.5); }
+    .vb-chip img { width: 52px; height: 52px; border-radius: 0.9rem; background: #F1E9DC; flex: none; object-fit: cover; }
+    .vb-chip-text { min-width: 0; flex: 1; }
+    .vb-chip-name { display: block; font-size: 13px; font-weight: 600; line-height: 1.25; color: #1A1714; }
+    .vb-chip-name:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .vb-compare:hover { text-decoration-color: #FDFBF7; }
+    .vb-note { background: #F3E6CF; }
+    .wb-h { max-width: 22ch; }
+    /* Review fixes, 2026-11-30 */
+    #shop .atc-btn { min-height: 44px; padding-inline: 16px; }
+    .vb-chip-name { display: flex; align-items: flex-end; min-height: 44px; padding-bottom: 1px; }
+    .vb-chip-text { display: flex; flex-direction: column; justify-content: center; }
+    .vb-chip-sub { margin-top: 1px; }
+    .wb-golden.wb-send { display: flex; flex-direction: column; gap: 10px; max-width: 480px; background: none; }
+    .wb-golden.wb-send .wb-line { background: #F3E6CF; }
+    .wb-body .wb-spec { margin-bottom: 18px; }
+    @media (max-width: 767px) { #family figcaption { margin-bottom: 1.5rem; } }    .vb-chip-sub { display: block; font-size: 12px; color: #5A5249; margin-top: 2px; }
+    .vb-add { display: inline-flex; align-items: center; justify-content: center; gap: 4px; white-space: nowrap; flex: none; min-height: 44px; min-width: 44px; padding: 0 16px; border-radius: 999px; background: #1A1714; color: #FDFBF7; font-size: 13px; font-weight: 600; border: 0; cursor: pointer; transition: background-color .2s ease, transform .2s ease; }
+    .vb-add:hover { background: #C4841D; color: #1A1714; }
+    .vb-add:active { transform: scale(0.97); }
+    .vb-add:focus-visible { outline: 2px solid #C4841D; outline-offset: 3px; }
+    .vb-add.added { background: #5A5249; color: #FDFBF7; }
+    @media (max-width: 560px) {
+      .vb-row { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+      .vb-chip img { width: 44px; height: 44px; }
+    }
+    /* WHICH BOTTLE: Golden on a syrup-gold ground, Dark on a syrup-dark ground */
+    .wb-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .wb-panel { border-radius: 2rem; overflow: hidden; display: grid; grid-template-rows: auto 1fr; }
+    .wb-golden { background: #F3E6CF; color: #1A1714; }
+    .wb-dark { background: #2B1C10; color: #FDFBF7; }
+    .wb-top { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: center; gap: 8px; padding: 28px 28px 0; }
+    .wb-top img { width: 100%; aspect-ratio: 1 / 1; object-fit: contain; border-radius: 1.5rem; }
+    .wb-golden .wb-top img { mix-blend-mode: multiply; }
+    .wb-dark .wb-top img { background: #F1E9DC; }
+    .wb-swatch { width: 56px; height: 8px; border-radius: 999px; margin-bottom: 14px; }
+    .wb-golden .wb-swatch { background: linear-gradient(90deg, #F6D78A, #E3A944); }
+    .wb-dark .wb-swatch { background: linear-gradient(90deg, #A9561A, #6A3210); }
+    .wb-name { font-family: 'Fraunces', Georgia, serif; font-weight: 500; font-size: clamp(26px, 2.6vw, 36px); line-height: 1.1; letter-spacing: -0.02em; }
+    .wb-body { padding: 24px 28px 28px; display: flex; flex-direction: column; }
+    .wb-spec { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 10px 16px; font-size: 14px; line-height: 1.55; padding: 18px 0; border-top: 1px solid rgba(26,23,20,0.12); }
+    .wb-dark .wb-spec { border-top-color: rgba(253,251,247,0.14); }
+    .wb-spec dt { font-weight: 600; }
+    .wb-golden .wb-spec dd { color: #4A433C; }
+    .wb-dark .wb-spec dd { color: #D9D1C4; }
+    .wb-spec a { text-decoration: underline; text-underline-offset: 3px; }
+    .wb-golden .wb-spec a { color: #8B5E14; }
+    .wb-dark .wb-spec a { color: #F4C77D; }
+    .wb-buy { margin-top: auto; display: flex; flex-direction: column; gap: 10px; }
+    .wb-line { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 10px 10px 18px; border-radius: 1.25rem; }
+    .wb-golden .wb-line { background: rgba(255,255,255,0.6); }
+    .wb-dark .wb-line { background: rgba(253,251,247,0.08); }
+    .wb-line a { font-size: 14px; font-weight: 600; text-decoration: none; color: inherit; }
+    .wb-line a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .wb-line small { display: block; font-size: 12.5px; font-weight: 400; margin-top: 2px; }
+    .wb-golden .wb-line small { color: #5A5249; }
+    .wb-dark .wb-line small { color: #BDB3A6; }
+    .wb-dark .vb-add { background: #F4C77D; color: #1A1714; }
+    .wb-dark .vb-add:hover { background: #FDFBF7; }
+    .wb-dark .vb-add.added { background: #5A5249; color: #FDFBF7; }
+    @media (max-width: 860px) {
+      .wb-grid { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 480px) {
+      .wb-top { padding: 22px 20px 0; }
+      .wb-body { padding: 20px; }
+      .wb-spec { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+      .wb-spec dd { margin-bottom: 10px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .vb-add { transition: none; }
+      .vb-add:active { transform: none; }
+    }
     @media (prefers-reduced-motion: reduce) {
       .reveal { opacity: 1; transform: none; transition: none; }
       .btn-premium, .img-zoom, .accordion-content, .accordion-icon { transition: none; }
@@ -206,7 +288,7 @@
   <!-- HERO -->
   <section class="relative min-h-[calc(100svh-6.375rem)] md:min-h-[calc(100dvh-4.375rem)] flex items-end pt-32 pb-16 md:pb-24 px-4 md:px-8">
     <div class="absolute inset-0">
-      <img src="/assets/images/cities/vancouver-pickup.webp" alt="Two maple leaf bottles of Maple Terroir syrup beside a paper shopping bag on a wooden counter, rain on the window and evergreens outside" class="w-full h-full object-cover object-center">
+      <img src="/assets/images/cities/vancouver-pickup.webp" alt="Two maple leaf bottles of Maple Terroir syrup beside a paper shopping bag on a wooden counter, rain on the window and evergreens outside" class="vb-hero-img w-full h-full object-cover object-center">
     </div>
     <div class="absolute inset-0 bg-gradient-to-t from-charcoal/85 via-charcoal/40 to-charcoal/10"></div>
     <div class="relative max-w-[1400px] mx-auto w-full">
@@ -224,16 +306,22 @@
       <h1 class="reveal reveal-delay-1 font-display text-4xl md:text-6xl lg:text-7xl font-medium text-cream tracking-tight leading-[1.08] max-w-4xl">
         Buy Maple Syrup<br>in Vancouver.
       </h1>
-      <p class="reveal reveal-delay-2 text-warm-gray-300 leading-relaxed max-w-[58ch] text-lg mt-6">
-        Our single-origin maple syrup costs $14.99 to $24.99 a bottle, and we pack it at our own location on Shaughnessy Street. Choose free pickup at checkout and your order is usually ready in 24 hours.
+      <p class="reveal reveal-delay-2 text-warm-gray-300 leading-relaxed max-w-[58ch] text-base md:text-lg mt-5 md:mt-6">
+        Single-origin maple syrup in two grades, Golden and Dark, from $14.99 a 250 mL bottle. Add one here and pick it up at 9291 Shaughnessy Street.
       </p>
-      <div class="reveal reveal-delay-3 mt-8 flex flex-wrap gap-4">
-        <a href="/products" class="btn-premium inline-flex items-center gap-3 bg-amber-warm text-charcoal rounded-full px-7 py-4 text-sm font-semibold group">
-          <span>Shop Maple Syrup</span>
-          <span class="w-7 h-7 rounded-full bg-white/15 flex items-center justify-center transition duration-500 group-hover:translate-x-0.5"><svg class="w-3.5 h-3.5" viewBox="0 0 12 12" fill="none"><path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </a>
-        <a href="#pickup" class="btn-premium inline-flex items-center gap-3 bg-white/10 border border-white/20 text-cream rounded-full px-7 py-4 text-sm font-medium hover:bg-white/15">Free Pickup in Vancouver</a>
+      <div class="reveal reveal-delay-3 mt-6 md:mt-8 vb-row" aria-label="Add a bottle to your cart">
+        <div class="vb-chip">
+          <img src="/assets/images/cards/organic-pure-maple-syrup-250ml.webp" alt="" width="104" height="104">
+          <span class="vb-chip-text"><a href="/products/organic-pure-maple-syrup-250ml" class="vb-chip-name">Golden, organic</a><span class="vb-chip-sub">250 mL &middot; $14.99</span></span>
+          <button class="vb-add" data-variant-id="gid://shopify/ProductVariant/45815550673145" onclick="MapleCart.addFromBtn(this)" aria-label="Add Organic Pure Maple Syrup 250ml to cart">Add</button>
+        </div>
+        <div class="vb-chip">
+          <img src="/assets/images/cards/pure-maple-syrup-maple-leaf-bottle-250ml.webp" alt="" width="104" height="104">
+          <span class="vb-chip-text"><a href="/products/pure-maple-syrup-maple-leaf-bottle-250ml" class="vb-chip-name">Dark, maple leaf bottle</a><span class="vb-chip-sub">250 mL &middot; $24.99</span></span>
+          <button class="vb-add" data-variant-id="gid://shopify/ProductVariant/45815541301497" onclick="MapleCart.addFromBtn(this)" aria-label="Add Pure Maple Syrup Maple Leaf Bottle 250ml to cart">Add</button>
+        </div>
       </div>
+      <a href="#which-bottle" class="reveal reveal-delay-3 inline-flex items-center min-h-[44px] mt-2 text-sm font-medium text-cream underline underline-offset-4 decoration-white/40 vb-compare">Compare Golden and Dark</a>
     </div>
   </section>
 
@@ -271,19 +359,40 @@
           Shop Real Maple Syrup in Vancouver
         </h2>
         <p class="reveal reveal-delay-2 text-warm-gray-600 leading-relaxed max-w-[52ch] text-lg mt-4">
-          Every bottle single-origin from one farm. Three 250 mL syrups: the organic syrup, the First Tap Nouveau limited harvest, and the classic maple leaf bottle.
+          Three 250 mL syrups from one farm, plus Organic Maple Cream Butter and organic maple sugar, all in the same pickup order.
         </p>
       </div>
-      <div id="syrup-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 md:gap-6">
-        <div id="syrup-loading" class="col-span-full">
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5 md:gap-6">
-            <div class="skeleton-card aspect-[3/4]"></div>
-            <div class="skeleton-card aspect-[3/4] hidden sm:block"></div>
-            <div class="skeleton-card aspect-[3/4] hidden lg:block"></div>
-            <div class="skeleton-card aspect-[3/4] hidden xl:block"></div>
-          </div>
-        </div>
+      <!-- SHELF:START handles="organic-pure-maple-syrup-250ml,organic-first-tap-nouveau-limited-edition-pure-maple-syrup-limited-edition,pure-maple-syrup-maple-leaf-bottle-250ml,organic-maple-cream-butter-jar,organic-pure-maple-sugar" -->
+      <style>@media (max-width:1023px){[data-shelf]>article:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row}[data-shelf]>article:last-child:nth-child(odd)>a{flex:none;width:calc(50% - 6px)}[data-shelf]>article:last-child:nth-child(odd)>div{justify-content:center}[data-shelf]>article:last-child:nth-child(odd)>div>div{margin-top:0}}@media (min-width:768px) and (max-width:1023px){[data-shelf]>article:last-child:nth-child(odd)>a{width:calc(50% - 10px)}}</style>
+      <div data-shelf class="grid grid-cols-2 lg:grid-cols-5 gap-3 md:gap-5">
+        <article class="product-card ring-1 ring-warm-gray-200/30 flex flex-col"><a href="/products/organic-pure-maple-syrup-250ml" class="block relative aspect-square overflow-hidden bg-white" tabindex="-1" aria-hidden="true"><img src="https://cdn.shopify.com/s/files/1/0636/0763/6217/files/Maplesyruporganic250ml.png?v=1749671434&amp;width=600" alt="" class="w-full h-full object-cover" loading="lazy" width="600" height="600"></a><div class="p-4 md:p-5 flex flex-col flex-1"><h3 class="font-display text-[15px] md:text-base font-medium text-charcoal leading-snug"><a href="/products/organic-pure-maple-syrup-250ml" class="hover:text-amber-warm transition-colors">Organic Pure Maple Syrup 250ml</a></h3><p class="text-xs text-warm-gray-400 mt-1 min-h-[1rem]">250 mL</p><div class="mt-auto pt-3 flex items-center justify-between gap-2 flex-wrap"><p class="text-sm font-medium text-charcoal" data-price>$14.99</p><button class="atc-btn" data-variant-id="gid://shopify/ProductVariant/45815550673145" onclick="MapleCart.addFromBtn(this)" aria-label="Add Organic Pure Maple Syrup 250ml to cart">+ Add</button></div></div></article>
+        <article class="product-card ring-1 ring-warm-gray-200/30 flex flex-col"><a href="/products/organic-first-tap-nouveau-limited-edition-pure-maple-syrup-limited-edition" class="block relative aspect-square overflow-hidden bg-white" tabindex="-1" aria-hidden="true"><img src="https://cdn.shopify.com/s/files/1/0636/0763/6217/products/organic-maple-syrup-nouveau-250ml.jpg?v=1749671602&amp;width=600" alt="" class="w-full h-full object-cover" loading="lazy" width="600" height="600"></a><div class="p-4 md:p-5 flex flex-col flex-1"><h3 class="font-display text-[15px] md:text-base font-medium text-charcoal leading-snug"><a href="/products/organic-first-tap-nouveau-limited-edition-pure-maple-syrup-limited-edition" class="hover:text-amber-warm transition-colors">Organic First Tap Nouveau Limited Edition Pure Maple Syrup</a></h3><p class="text-xs text-warm-gray-400 mt-1 min-h-[1rem]">250 mL</p><div class="mt-auto pt-3 flex items-center justify-between gap-2 flex-wrap"><p class="text-sm font-medium text-charcoal" data-price>$19.99</p><button class="atc-btn" data-variant-id="gid://shopify/ProductVariant/45815545397497" onclick="MapleCart.addFromBtn(this)" aria-label="Add Organic First Tap Nouveau Limited Edition Pure Maple Syrup to cart">+ Add</button></div></div></article>
+        <article class="product-card ring-1 ring-warm-gray-200/30 flex flex-col"><a href="/products/pure-maple-syrup-maple-leaf-bottle-250ml" class="block relative aspect-square overflow-hidden bg-white" tabindex="-1" aria-hidden="true"><img src="https://cdn.shopify.com/s/files/1/0636/0763/6217/products/maple-syrup-maple-leaf-250ml.jpg?v=1749671463&amp;width=600" alt="" class="w-full h-full object-cover" loading="lazy" width="600" height="600"></a><div class="p-4 md:p-5 flex flex-col flex-1"><h3 class="font-display text-[15px] md:text-base font-medium text-charcoal leading-snug"><a href="/products/pure-maple-syrup-maple-leaf-bottle-250ml" class="hover:text-amber-warm transition-colors">Pure Maple Syrup Maple Leaf Bottle 250ml</a></h3><p class="text-xs text-warm-gray-400 mt-1 min-h-[1rem]">250 mL</p><div class="mt-auto pt-3 flex items-center justify-between gap-2 flex-wrap"><p class="text-sm font-medium text-charcoal" data-price>$24.99</p><button class="atc-btn" data-variant-id="gid://shopify/ProductVariant/45815541301497" onclick="MapleCart.addFromBtn(this)" aria-label="Add Pure Maple Syrup Maple Leaf Bottle 250ml to cart">+ Add</button></div></div></article>
+        <article class="product-card ring-1 ring-warm-gray-200/30 flex flex-col"><a href="/products/organic-maple-cream-butter-jar" class="block relative aspect-square overflow-hidden bg-white" tabindex="-1" aria-hidden="true"><img src="https://cdn.shopify.com/s/files/1/0636/0763/6217/files/Maplebutter.png?v=1749671359&amp;width=600" alt="" class="w-full h-full object-cover" loading="lazy" width="600" height="600"></a><div class="p-4 md:p-5 flex flex-col flex-1"><h3 class="font-display text-[15px] md:text-base font-medium text-charcoal leading-snug"><a href="/products/organic-maple-cream-butter-jar" class="hover:text-amber-warm transition-colors">Organic Maple Cream Butter Jar</a></h3><p class="text-xs text-warm-gray-400 mt-1 min-h-[1rem]">160 g</p><div class="mt-auto pt-3 flex items-center justify-between gap-2 flex-wrap"><p class="text-sm font-medium text-charcoal" data-price>$11.99</p><button class="atc-btn" data-variant-id="gid://shopify/ProductVariant/45815552999673" onclick="MapleCart.addFromBtn(this)" aria-label="Add Organic Maple Cream Butter Jar to cart">+ Add</button></div></div></article>
+        <article class="product-card ring-1 ring-warm-gray-200/30 flex flex-col"><a href="/products/organic-pure-maple-sugar" class="block relative aspect-square overflow-hidden bg-white" tabindex="-1" aria-hidden="true"><img src="https://cdn.shopify.com/s/files/1/0636/0763/6217/products/organic-maple-sugar-box.jpg?v=1749671374&amp;width=600" alt="" class="w-full h-full object-cover" loading="lazy" width="600" height="600"></a><div class="p-4 md:p-5 flex flex-col flex-1"><h3 class="font-display text-[15px] md:text-base font-medium text-charcoal leading-snug"><a href="/products/organic-pure-maple-sugar" class="hover:text-amber-warm transition-colors">Organic Pure Maple Sugar</a></h3><p class="text-xs text-warm-gray-400 mt-1 min-h-[1rem]">100 g</p><div class="mt-auto pt-3 flex items-center justify-between gap-2 flex-wrap"><p class="text-sm font-medium text-charcoal" data-price>$9.99</p><button class="atc-btn" data-variant-id="gid://shopify/ProductVariant/45815552213241" onclick="MapleCart.addFromBtn(this)" aria-label="Add Organic Pure Maple Sugar to cart">+ Add</button></div></div></article>
       </div>
+      <script>
+      (function () {
+        if (window.__mtShelfLive) return; window.__mtShelfLive = true;
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+        function run() {
+        var btns = [].slice.call(document.querySelectorAll('[data-shelf] .atc-btn[data-variant-id]'));
+        var ids = btns.map(function (b) { return b.getAttribute('data-variant-id'); }).filter(function (id, i, a) { return a.indexOf(id) === i; });
+        if (!ids.length) return;
+        fetch('https://maple-terroir.myshopify.com/api/2026-01/graphql.json', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Shopify-Storefront-Access-Token': '59618e3b6f5e626df6c5f527b4972d3d' }, body: JSON.stringify({ query: 'query($ids:[ID!]!){nodes(ids:$ids){... on ProductVariant{id availableForSale price{amount}}}}', variables: { ids: ids } }) })
+          .then(function (r) { return r.json(); }).then(function (r) {
+            var by = {}; ((r.data && r.data.nodes) || []).forEach(function (n) { if (n) by[n.id] = n; });
+            btns.forEach(function (b) {
+              var n = by[b.getAttribute('data-variant-id')]; if (!n) return;
+              var pe = b.closest('article') && b.closest('article').querySelector('[data-price]');
+              if (pe && n.price) pe.textContent = '$' + parseFloat(n.price.amount).toFixed(2);
+              if (!n.availableForSale) { b.disabled = true; b.removeAttribute('onclick'); b.textContent = 'Sold out'; }
+            });
+          }).catch(function () {});
+        }
+      })();
+    </script>
+      <!-- SHELF:END -->
       <div class="reveal mt-12">
         <a href="/collections/premium-maple-syrup" class="btn-premium inline-flex items-center gap-3 bg-charcoal text-cream rounded-full px-7 py-4 text-sm font-semibold group">
           <span>View All Maple Syrup</span>
@@ -337,47 +446,112 @@
   <!-- REVIEWS:END -->
 
 
-  <!-- FREE PICKUP ON SHAUGHNESSY STREET -->
+  <!-- WHICH BOTTLE -->
+  <section id="which-bottle" class="scroll-mt-28 py-16 md:py-24 px-4 md:px-8">
+    <div class="max-w-[1400px] mx-auto">
+      <div class="mb-10 md:mb-12">
+        <h2 class="reveal reveal-delay-1 font-display text-3xl md:text-4xl lg:text-5xl font-medium text-charcoal tracking-tight leading-tight wb-h">Which Maple Syrup to Buy: Golden or Dark</h2>
+        <p class="reveal reveal-delay-2 text-warm-gray-600 leading-relaxed max-w-[58ch] text-lg mt-4">Both grades come from the same farm. Golden comes from early in the season and Dark from late in the season, so choose by what you will pour it on.</p>
+      </div>
+      <div class="wb-grid">
+        <article class="wb-panel wb-golden reveal">
+          <div class="wb-top">
+            <img src="/assets/images/cards/organic-pure-maple-syrup-250ml.webp" alt="A 250 mL bottle of Maple Terroir Organic Pure Maple Syrup, Golden" width="1000" height="1000" loading="lazy">
+            <div>
+              <div class="wb-swatch" aria-hidden="true"></div>
+              <h3 class="wb-name">Golden, Delicate Taste</h3>
+            </div>
+          </div>
+          <div class="wb-body">
+            <dl class="wb-spec">
+              <dt>Harvest</dt><dd>Early in the season</dd>
+              <dt>Taste</dt><dd>Light, with a delicate maple flavor</dd>
+              <dt>Reach for it with</dt><dd>Ice cream, yogurt, fresh fruit and cheese, or a light stack of pancakes</dd>
+              <dt>Organic</dt><dd>Certified by Ecocert, Canada Organic and USDA Organic. <a href="/certifications">What each one checks</a></dd>
+            </dl>
+            <div class="wb-buy">
+              <div class="wb-line">
+                <span><a href="/products/organic-pure-maple-syrup-250ml">Organic Pure Maple Syrup</a><small>250 mL, $14.99</small></span>
+                <button class="vb-add" data-variant-id="gid://shopify/ProductVariant/45815550673145" onclick="MapleCart.addFromBtn(this)" aria-label="Add Organic Pure Maple Syrup 250ml to cart">Add</button>
+              </div>
+              <div class="wb-line">
+                <span><a href="/products/organic-first-tap-nouveau-limited-edition-pure-maple-syrup-limited-edition">First Tap Nouveau</a><small>250 mL in a gift box, $19.99. Bottled on the first day of the season, each bottle numbered.</small></span>
+                <button class="vb-add" data-variant-id="gid://shopify/ProductVariant/45815545397497" onclick="MapleCart.addFromBtn(this)" aria-label="Add Organic First Tap Nouveau Limited Edition Pure Maple Syrup to cart">Add</button>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="wb-panel wb-dark reveal reveal-delay-1">
+          <div class="wb-top">
+            <img src="/assets/images/cards/pure-maple-syrup-maple-leaf-bottle-250ml.webp" alt="A 250 mL maple leaf glass bottle of Maple Terroir Pure Maple Syrup, Dark" width="1000" height="1000" loading="lazy">
+            <div>
+              <div class="wb-swatch" aria-hidden="true"></div>
+              <h3 class="wb-name">Dark, Robust Taste</h3>
+            </div>
+          </div>
+          <div class="wb-body">
+            <dl class="wb-spec">
+              <dt>Harvest</dt><dd>Late in the season</dd>
+              <dt>Taste</dt><dd>Deeper, with a stronger maple flavor</dd>
+              <dt>Reach for it with</dt><dd>Baking, coffee and glazes, or pancakes where you want the maple to come through the butter</dd>
+              <dt>The bottle</dt><dd>Glass shaped like a maple leaf. Not certified organic.</dd>
+            </dl>
+            <div class="wb-buy">
+              <div class="wb-line">
+                <span><a href="/products/pure-maple-syrup-maple-leaf-bottle-250ml">Pure Maple Syrup Maple Leaf Bottle</a><small>250 mL, $24.99</small></span>
+                <button class="vb-add" data-variant-id="gid://shopify/ProductVariant/45815541301497" onclick="MapleCart.addFromBtn(this)" aria-label="Add Pure Maple Syrup Maple Leaf Bottle 250ml to cart">Add</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="reveal text-sm text-warm-gray-600 leading-relaxed mt-8 max-w-[64ch]">Both grades are pure maple syrup with nothing added, no preservatives and no coloring, and both are Canada Grade A. Our <a href="/terroir" class="text-amber-deep underline underline-offset-4 hover:text-charcoal">terroir page</a> explains how the season sets the color.</p>
+    </div>
+  </section>
+
+
+  <!-- WHERE TO BUY: FREE PICKUP ON SHAUGHNESSY STREET -->
   <section id="pickup" class="scroll-mt-28 py-16 md:py-24 px-4 md:px-8">
     <div class="max-w-[1400px] mx-auto">
       <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center">
         <div>
           <h2 class="reveal reveal-delay-1 font-display text-3xl md:text-4xl lg:text-5xl font-medium text-charcoal tracking-tight leading-tight mb-6">
-            Pick Up Your Order Free on Shaughnessy Street
+            Where to Buy Maple Syrup in Vancouver
           </h2>
           <p class="reveal reveal-delay-2 text-warm-gray-600 leading-relaxed mb-4 max-w-[58ch]">
-            We pack every online order at 9291 Shaughnessy Street, so if you live in Vancouver, you can collect yours from us in person.
+            Buy it here, online, and pick it up free from us at 9291 Shaughnessy Street. Place the order first, then choose local pickup at checkout.
           </p>
           <ul class="reveal reveal-delay-2 divide-y divide-warm-gray-200/60 border-y border-warm-gray-200/60 mb-8">
             <li class="py-5 flex gap-5 items-baseline">
               <span class="font-display text-xl font-medium text-amber-warm w-12 flex-shrink-0">01</span>
               <div>
                 <h3 class="font-display text-lg font-medium text-charcoal mb-1">Order online</h3>
-                <p class="text-sm text-warm-gray-600 leading-relaxed">Add your syrup to the cart on mapleterroir.com and go to checkout.</p>
+                <p class="text-sm text-warm-gray-600 leading-relaxed">Add your bottles to the cart on this page or anywhere on mapleterroir.com.</p>
               </div>
             </li>
             <li class="py-5 flex gap-5 items-baseline">
               <span class="font-display text-xl font-medium text-amber-warm w-12 flex-shrink-0">02</span>
               <div>
                 <h3 class="font-display text-lg font-medium text-charcoal mb-1">Choose local pickup</h3>
-                <p class="text-sm text-warm-gray-600 leading-relaxed">At checkout, choose local pickup. We charge nothing for it, on an order of any size.</p>
+                <p class="text-sm text-warm-gray-600 leading-relaxed">At checkout, choose local pickup.</p>
               </div>
             </li>
             <li class="py-5 flex gap-5 items-baseline">
               <span class="font-display text-xl font-medium text-amber-warm w-12 flex-shrink-0">03</span>
               <div>
                 <h3 class="font-display text-lg font-medium text-charcoal mb-1">Collect it</h3>
-                <p class="text-sm text-warm-gray-600 leading-relaxed">Come to 9291 Shaughnessy Street, Vancouver, BC V6P 6P4. The checkout lists pickup orders as usually ready in 24 hours.</p>
+                <p class="text-sm text-warm-gray-600 leading-relaxed">Come to 9291 Shaughnessy Street, Vancouver, BC, and collect it.</p>
               </div>
             </li>
           </ul>
+          <p class="reveal text-sm text-charcoal leading-relaxed mb-4 max-w-[58ch] rounded-[2rem] vb-note px-6 py-4"><b class="font-semibold">Christmas:</b> pickup on Shaughnessy Street runs until December 23.</p>
           <p class="reveal text-sm text-warm-gray-600 leading-relaxed mb-4 max-w-[58ch]"><b class="font-semibold text-charcoal">Stocking up?</b> Every syrup we sell is also sold by the case, with 10 percent off a 12-pack and 15 percent off a 24-pack, and you collect a case the same way. Twenty-four bottles of the organic syrup cost $306, which works out to $12.75 a bottle.</p>
-          <p class="reveal text-sm text-warm-gray-600 leading-relaxed mb-8 max-w-[58ch]">A question about your order before you come by? Email <a href="mailto:info@mapleterroir.com" class="text-amber-deep hover:text-charcoal transition-colors">info@mapleterroir.com</a> or call <a href="tel:+16043246556" class="text-amber-deep hover:text-charcoal transition-colors">+1 (604) 324-6556</a>.</p>
-          <a href="/products" class="reveal btn-premium inline-flex items-center gap-3 bg-charcoal text-cream rounded-full px-7 py-4 text-sm font-semibold">Order for Pickup <svg class="w-4 h-4" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <p class="reveal text-sm text-warm-gray-600 leading-relaxed mb-8 max-w-[58ch]">A question about your order before you come by? Email <a href="mailto:info@mapleterroir.com" class="text-amber-deep hover:text-charcoal transition-colors">info@mapleterroir.com</a> or call <a href="tel:+16043246556" class="whitespace-nowrap text-amber-deep hover:text-charcoal transition-colors">+1 (604) 324-6556</a>.</p>
+          <a href="#shop" class="reveal btn-premium inline-flex items-center gap-3 bg-charcoal text-cream rounded-full px-7 py-4 text-sm font-semibold">Choose Your Syrup <svg class="w-4 h-4" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
         <div class="reveal reveal-delay-1">
-          <div class="bg-warm-gray-100/60 ring-1 ring-warm-gray-200/40 p-2 md:p-2.5 rounded-[2rem]">
-            <div class="overflow-hidden rounded-[calc(2rem-0.5rem)]">
+          <div class="rounded-[2rem]">
+            <div class="overflow-hidden rounded-[2rem]">
               <img src="/assets/images/cities/vancouver-maple-salmon.webp" alt="A maple leaf bottle of Maple Terroir syrup beside maple-glazed salmon on a cedar plank, rain on the window behind" class="w-full aspect-[4/5] object-cover img-zoom" loading="lazy" width="1080" height="1341">
             </div>
           </div>
@@ -396,14 +570,23 @@
             Send Syrup From Vancouver to Family in Another Province
           </h2>
           <p class="reveal reveal-delay-2 text-warm-gray-500 text-sm leading-relaxed">
-            You order here, and we pack it for them in Vancouver.
+            You order here, and we send it from Vancouver.
           </p>
+          <div class="reveal reveal-delay-2 wb-golden wb-send mt-6">
+            <div class="wb-line">
+              <span><a href="/products/pure-maple-syrup-maple-leaf-bottle-250ml">Maple Leaf Bottle, Dark</a><small>250 mL, $24.99</small></span>
+              <button class="vb-add" data-variant-id="gid://shopify/ProductVariant/45815541301497" onclick="MapleCart.addFromBtn(this)" aria-label="Add Pure Maple Syrup Maple Leaf Bottle 250ml to cart">Add</button>
+            </div>
+            <div class="wb-line">
+              <span><a href="/products/organic-first-tap-nouveau-limited-edition-pure-maple-syrup-limited-edition">First Tap Nouveau, Golden</a><small>250 mL in a gift box, $19.99</small></span>
+              <button class="vb-add" data-variant-id="gid://shopify/ProductVariant/45815545397497" onclick="MapleCart.addFromBtn(this)" aria-label="Add Organic First Tap Nouveau Limited Edition Pure Maple Syrup to cart">Add</button>
+            </div>
+          </div>
         </div>
         <div class="md:col-span-7 space-y-5 text-warm-gray-600 leading-relaxed">
-          <p class="reveal">At checkout, type the name and address of the person you are sending to in place of your own.</p>
-          <p class="reveal reveal-delay-1">For a gift, we suggest the <a href="/products/pure-maple-syrup-maple-leaf-bottle-250ml" class="text-amber-deep hover:text-charcoal transition-colors">Maple Leaf Bottle</a>. The glass itself takes the form of a maple leaf, and inside is the darkest and most robust of our three syrups, from the late harvest. For someone who already loves maple, the <a href="/products/organic-first-tap-nouveau-limited-edition-pure-maple-syrup-limited-edition" class="text-amber-deep hover:text-charcoal transition-colors">First Tap Nouveau</a> is drawn from the small batch collected on the opening day of the season, and every bottle carries its own serial number. For a boxed set to someone here in the city, see our <a href="/locations-we-serve/canada/gift-baskets-vancouver" class="text-amber-deep hover:text-charcoal transition-colors">Vancouver gift baskets</a>.</p>
-          <p class="reveal reveal-delay-2">We do not add gift wrap or a gift message, so let them know a parcel from Vancouver is on its way.</p>
-        </div>
+          <p class="reveal text-charcoal"><b class="font-semibold">For Christmas, order by December 10</b> for delivery to any province.</p>
+          <p class="reveal">At checkout, type the name and address of the person you are sending to in place of your own. Sending to more than one person? In the cart, choose Send to several addresses: each person gets their own address and an optional gift message, and you pay once.</p>
+          <p class="reveal reveal-delay-1">For a boxed set to someone here in the city, see our <a href="/locations-we-serve/canada/gift-baskets-vancouver" class="text-amber-deep hover:text-charcoal transition-colors">Vancouver gift baskets</a>.</p>        </div>
       </div>
     </div>
   </section>
@@ -437,25 +620,25 @@
         </h2>
       </div>
       <div class="reveal reveal-delay-2 space-y-3 lg:col-span-8">
-        <div class="bg-white ring-1 ring-warm-gray-200/30 rounded-2xl overflow-hidden">
-          <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between px-6 py-5 text-left">
-            <h3 class="font-display text-lg font-medium text-charcoal pr-4">Can I pick up maple syrup in Vancouver?</h3>
-            <svg class="accordion-icon w-5 h-5 text-warm-gray-400 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
-          </button>
-          <div class="accordion-content px-6">
-            <p class="pb-5 text-sm text-warm-gray-600 leading-relaxed">Yes. Order on <a href="/" class="text-amber-deep hover:text-charcoal transition-colors">mapleterroir.com</a>, choose local pickup at checkout, and collect the order at 9291 Shaughnessy Street, Vancouver. We charge nothing for pickup on any order, and the checkout lists pickup orders as usually ready in 24 hours.</p>
-          </div>
-        </div>
-        <div class="bg-white ring-1 ring-warm-gray-200/30 rounded-2xl overflow-hidden">
+        <div class="bg-white ring-1 ring-warm-gray-200/30 rounded-[2rem] overflow-hidden">
           <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between px-6 py-5 text-left">
             <h3 class="font-display text-lg font-medium text-charcoal pr-4">Where can I buy maple syrup in Vancouver?</h3>
             <svg class="accordion-icon w-5 h-5 text-warm-gray-400 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
           </button>
           <div class="accordion-content px-6">
-            <p class="pb-5 text-sm text-warm-gray-600 leading-relaxed">Online at <a href="/" class="text-amber-deep hover:text-charcoal transition-colors">mapleterroir.com</a>, and you can collect the order free at our location on Shaughnessy Street. We source all of our syrup from a single farm in the Appalachian Mountains of Quebec.</p>
+            <p class="pb-5 text-sm text-warm-gray-600 leading-relaxed">Here, on <a href="/" class="text-amber-deep hover:text-charcoal transition-colors">mapleterroir.com</a>. Add your bottles to the cart, choose local pickup at checkout, and collect the order at 9291 Shaughnessy Street, Vancouver. Every bottle comes from a single farm in the Appalachian Mountains of Quebec.</p>
           </div>
         </div>
-        <div class="bg-white ring-1 ring-warm-gray-200/30 rounded-2xl overflow-hidden">
+        <div class="bg-white ring-1 ring-warm-gray-200/30 rounded-[2rem] overflow-hidden">
+          <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between px-6 py-5 text-left">
+            <h3 class="font-display text-lg font-medium text-charcoal pr-4">Is your maple syrup 100% pure?</h3>
+            <svg class="accordion-icon w-5 h-5 text-warm-gray-400 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="accordion-content px-6">
+            <p class="pb-5 text-sm text-warm-gray-600 leading-relaxed">Yes. Both grades are pure maple syrup with nothing added, no preservatives and no coloring, and both are Canada Grade A. The Golden organic syrup is also certified by Ecocert, Canada Organic and USDA Organic.</p>
+          </div>
+        </div>
+        <div class="bg-white ring-1 ring-warm-gray-200/30 rounded-[2rem] overflow-hidden">
           <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between px-6 py-5 text-left">
             <h3 class="font-display text-lg font-medium text-charcoal pr-4">How much is maple syrup delivery in Vancouver, and how fast is it?</h3>
             <svg class="accordion-icon w-5 h-5 text-warm-gray-400 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
@@ -464,7 +647,7 @@
             <p class="pb-5 text-sm text-warm-gray-600 leading-relaxed">Standard delivery is $19.99 and takes 3 to 9 business days. Express is $39.99 and gets there in 1 to 2 business days. Once an order reaches $99, we ship it free, and pickup at our Vancouver location costs nothing at any order size.</p>
           </div>
         </div>
-        <div class="bg-white ring-1 ring-warm-gray-200/30 rounded-2xl overflow-hidden">
+        <div class="bg-white ring-1 ring-warm-gray-200/30 rounded-[2rem] overflow-hidden">
           <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between px-6 py-5 text-left">
             <h3 class="font-display text-lg font-medium text-charcoal pr-4">Which maple syrup should I order?</h3>
             <svg class="accordion-icon w-5 h-5 text-warm-gray-400 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
@@ -473,13 +656,22 @@
             <p class="pb-5 text-sm text-warm-gray-600 leading-relaxed">Choose by how you will use it. For everyday pouring, the $14.99 Organic Pure Maple Syrup is a golden, delicate syrup from the early harvest. The $19.99 First Tap Nouveau comes from the first day of the season, with a serial number on each bottle. For a gift, we suggest the $24.99 Maple Leaf Bottle, which holds our darkest, most robust syrup. Each one is a 250 mL bottle.</p>
           </div>
         </div>
-        <div class="bg-white ring-1 ring-warm-gray-200/30 rounded-2xl overflow-hidden">
+        <div class="bg-white ring-1 ring-warm-gray-200/30 rounded-[2rem] overflow-hidden">
+          <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between px-6 py-5 text-left">
+            <h3 class="font-display text-lg font-medium text-charcoal pr-4">Where can I buy maple butter in Vancouver?</h3>
+            <svg class="accordion-icon w-5 h-5 text-warm-gray-400 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="accordion-content px-6">
+            <p class="pb-5 text-sm text-warm-gray-600 leading-relaxed">Our <a href="/products/organic-maple-cream-butter-jar" class="text-amber-deep hover:text-charcoal transition-colors">Organic Maple Cream Butter</a> is $11.99 for a 160 g jar. It is pure maple syrup boiled and whipped smooth, with nothing added. Add it to the same order and collect it on Shaughnessy Street.</p>
+          </div>
+        </div>
+        <div class="bg-white ring-1 ring-warm-gray-200/30 rounded-[2rem] overflow-hidden">
           <button onclick="toggleAccordion(this)" class="w-full flex items-center justify-between px-6 py-5 text-left">
             <h3 class="font-display text-lg font-medium text-charcoal pr-4">Can I buy maple syrup by the case in Vancouver?</h3>
             <svg class="accordion-icon w-5 h-5 text-warm-gray-400 flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
           </button>
           <div class="accordion-content px-6">
-            <p class="pb-5 text-sm text-warm-gray-600 leading-relaxed">Yes. Buy a 12-pack of any of our syrups and you save 10 percent, or buy a 24-pack and you save 15 percent. Twelve bottles of the Organic Pure Maple Syrup cost $162, or $13.50 each. You can collect a case free on Shaughnessy Street. For a larger or custom order, email <a href="mailto:info@mapleterroir.com" class="text-amber-deep hover:text-charcoal transition-colors">info@mapleterroir.com</a>.</p>
+            <p class="pb-5 text-sm text-warm-gray-600 leading-relaxed">Yes. Buy a 12-pack of any of our syrups and you save 10 percent, or buy a 24-pack and you save 15 percent. Twelve bottles of the Organic Pure Maple Syrup cost $162, or $13.50 each. You can collect a case on Shaughnessy Street. For a larger or custom order, email <a href="mailto:info@mapleterroir.com" class="text-amber-deep hover:text-charcoal transition-colors">info@mapleterroir.com</a>.</p>
           </div>
         </div>
       </div>
@@ -525,7 +717,7 @@
   </section>
 
 
-  <!-- CTA:START title="Real Canadian Maple Syrup for Vancouver." text="Shop the full maple syrup collection, then collect it free on Shaughnessy Street." href="/products" label="Shop Maple Syrup" href2="/terroir" label2="Read the Terroir Story" -->
+  <!-- CTA:START title="Real Canadian Maple Syrup for Vancouver." text="Shop the full maple syrup collection, then collect it on Shaughnessy Street." href="/products" label="Shop Maple Syrup" href2="/terroir" label2="Read the Terroir Story" -->
   <section class="pb-24 md:pb-40 px-4 md:px-8">
     <div class="max-w-[1400px] mx-auto">
       <div class="reveal">
@@ -533,7 +725,7 @@
           <div class="relative overflow-hidden rounded-[calc(2rem-0.5rem)] md:rounded-[calc(2.5rem-0.625rem)] bg-amber-warm p-10 md:p-16 lg:p-20 text-center text-charcoal min-h-[320px] flex flex-col items-center justify-center">
             <div class="relative">
               <h2 class="font-display text-3xl md:text-5xl lg:text-6xl font-medium tracking-tight leading-[1.1] mb-6 max-w-[20ch] mx-auto">Real Canadian Maple Syrup for Vancouver.</h2>
-              <p class="text-base md:text-lg text-charcoal/90 leading-relaxed max-w-[45ch] mx-auto mb-10 [&_a]:underline [&_a]:underline-offset-4">Shop the full maple syrup collection, then collect it free on Shaughnessy Street.</p>
+              <p class="text-base md:text-lg text-charcoal/90 leading-relaxed max-w-[45ch] mx-auto mb-10 [&_a]:underline [&_a]:underline-offset-4">Shop the full maple syrup collection, then collect it on Shaughnessy Street.</p>
               <div class="flex flex-wrap gap-3 justify-center">
                 <a href="/products" class="btn-premium inline-flex items-center gap-3 bg-charcoal text-cream rounded-full px-6 py-3.5 text-sm font-medium group">
                   <span>Shop Maple Syrup</span>
@@ -617,33 +809,6 @@
 
   <script>
     (function () {
-      var STOREFRONT_URL = 'https://maple-terroir.myshopify.com/api/2026-01/graphql.json';
-      var STOREFRONT_TOKEN = '59618e3b6f5e626df6c5f527b4972d3d';
-      function gql(q, v) { return fetch(STOREFRONT_URL, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Shopify-Storefront-Access-Token': STOREFRONT_TOKEN }, body: JSON.stringify({ query: q, variables: v || {} }) }).then(function (r) { return r.json(); }); }
-      function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
-
-      if (document.getElementById('syrup-grid')) gql('{ collectionByHandle(handle:"maple-syrup-all"){ products(first:8){ edges{ node{ title handle images(first:1){edges{node{url altText}}} variants(first:1){edges{node{id availableForSale priceV2{amount}}}} } } } } }')
-        .then(function (res) {
-          var grid = document.getElementById('syrup-grid');
-          var loading = document.getElementById('syrup-loading');
-          if (loading) loading.remove();
-          var products = res.data && res.data.collectionByHandle && res.data.collectionByHandle.products.edges.map(function (e) { return e.node; });
-          if (!products || !products.length) { grid.innerHTML = '<div class="col-span-full text-center py-8 text-warm-gray-400 text-sm">Visit our <a href="/collections/premium-maple-syrup" class="text-amber-deep">maple syrup collection</a> to shop all options.</div>'; return; }
-          // In stock first, so a sold-out bottle never leads the grid.
-          products = products.filter(function (p) { return p.variants.edges[0] && p.variants.edges[0].node.availableForSale && ['organic-maple-cream-butter-jar', 'organic-pure-maple-sugar', 'maple-organic-heaven-home-set'].indexOf(p.handle) === -1; });
-          products.sort(function (a, b) { var av = a.variants.edges[0] && a.variants.edges[0].node.availableForSale ? 1 : 0, bv = b.variants.edges[0] && b.variants.edges[0].node.availableForSale ? 1 : 0; return bv - av; });
-          products.forEach(function (p) {
-            var img = p.images.edges.length ? p.images.edges[0].node : null;
-            var variant = p.variants.edges.length ? p.variants.edges[0].node : null;
-            var price = variant ? parseFloat(variant.priceV2.amount).toFixed(2) : '';
-            var card = document.createElement('div');
-            card.className = 'reveal product-card ring-1 ring-warm-gray-200/30';
-            card.innerHTML = '<a href="/products/' + esc(p.handle) + '" class="block"><div class="aspect-square overflow-hidden bg-cream-dark">' + (img ? '<img src="' + esc(img.url) + '&width=600" alt="' + esc(img.altText || p.title) + '" class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" loading="lazy">' : '<div class="w-full h-full bg-cream-dark"></div>') + '</div><div class="p-5"><h3 class="font-display text-base font-medium text-charcoal mb-1 leading-snug">' + esc(p.title) + '</h3><div class="flex items-center justify-between mt-3"><p class="text-sm text-warm-gray-500 font-medium">$' + price + '</p>' + (variant && variant.availableForSale ? '<button class="atc-btn" data-variant-id="' + esc(variant.id) + '" onclick="event.stopPropagation();MapleCart.addFromBtn(this)">+ Add</button>' : (variant ? '<span class="sold-out-badge">Sold Out</span>' : '')) + '</div></div></a>';
-            grid.appendChild(card);
-            revealObs.observe(card);
-          });
-        }).catch(function () { var l = document.getElementById('syrup-loading'); if (l) l.textContent = 'Visit our maple syrup collection to shop all options.'; });
-
       window.toggleAccordion = function (btn) {
         var c = btn.nextElementSibling, ic = btn.querySelector('.accordion-icon'), open = c.classList.contains('open');
         document.querySelectorAll('.accordion-content.open').forEach(function (el) { el.classList.remove('open'); el.previousElementSibling.querySelector('.accordion-icon').classList.remove('open'); });
