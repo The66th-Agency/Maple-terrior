@@ -66,15 +66,15 @@ const META_OVERRIDES = {
   'maple-syrup-stroopwafel':
     'Canadian-style Dutch stroopwafels from Maple Terroir, filled with pure maple syrup and no artificial maple flavour.',
   'maple-leaf-mini-shortbread-cookies':
-    'Bite-size maple leaf shortbread cookies made with Canadian flour, butter and eggs, sweetened with pure Maple Terroir maple syrup.',
+    'Bite-size maple leaf shortbread cookies made with flour, butter and eggs, sweetened with pure Maple Terroir maple syrup.',
   // The count, weight and price lead, for "mini stroopwafels" (content map item 29, November 15, 2026).
   'maple-syrup-mini-stroopwafel':
-    'Mini stroopwafels sweetened with pure maple syrup: 15 bite-size pieces in a 128 g box for $8.99, about 60 cents each. Made in Canada with Canadian flour.',
+    'Mini stroopwafels sweetened with pure maple syrup: 15 bite-size pieces in a 128 g box for $8.99, about 60 cents each. Made in Ontario.',
   // The caddy's count and price each lead, for the brand searches that reach it (content map item 27, November 13, 2026).
   'pure-maple-syrup-stroopwafels-caddy':
-    'A caddy of 35 individually wrapped 34 g maple syrup stroopwafels for $39.99, about $1.14 each. Made in Canada with Canadian flour. Kosher and non-GMO.',
+    'A caddy of 35 individually wrapped 34 g maple syrup stroopwafels for $39.99, about $1.14 each. Made in Ontario. Kosher and non-GMO.',
   'cocoa-chocolate-maple-stroopwafels-caddy':
-    'Chocolate Maple Stroopwafels: individually wrapped 34g stroopwafels made with Canadian-grown flour and pure cocoa, sweetened with maple syrup.',
+    'Chocolate Maple Stroopwafels: individually wrapped 34g stroopwafels made with flour and pure cocoa, sweetened with maple syrup.',
   // "Maple tea" leads, for the search (840 a month, Mangools, November 6, 2026); the rest is Shawn's.
   'maple-ceylon-tea':
     'Maple tea: premium Ceylon dried non-GMO black tea leaves from Sri Lanka, blended with Maple Terroir pure maple syrup and pure maple extract packed in Canada.',
@@ -82,23 +82,23 @@ const META_OVERRIDES = {
   'organic-maple-cream-butter-jar':
     'Maple butter made from pure maple syrup alone, boiled to 112°C and whipped into a smooth cream, with no butter or dairy in it. A 160 g jar for $11.99.',
   'maple-sugar-sea-salt-cookies':
-    'Maple Terroir’s Maple Sugar & Sea Salt Cookies are made with Maple Terroir pure maple sugar, a touch of sea salt and Canadian non-GMO flour.',
+    'Maple Terroir’s Maple Sugar & Sea Salt Cookies are made with Maple Terroir pure maple sugar, a touch of sea salt and non-GMO flour.',
   'maple-syrup-blueberry-cookies':
-    'Maple Terroir’s Maple Syrup & Blueberry Cookies are made with Maple Terroir pure maple syrup, BC grown dried blueberries and Canadian non-GMO flour.',
+    'Maple Terroir’s Maple Syrup & Blueberry Cookies are made with Maple Terroir pure maple syrup, dried blueberries and non-GMO flour.',
   'maple-syrup-milk-chocolate-covered-almonds':
     'Maple syrup milk chocolate dipped roasted almonds are so popular, but we decided to make them even more mouth-watering.',
   'organic-first-tap-nouveau-limited-edition-pure-maple-syrup-limited-edition':
     'First Tap Organic Maple Syrup Nouveau is made on the first day of maple season, from the first tap of the tree. Each bottle is given a distinct serial number.',
   // "Maple popcorn" leads, with the bag size and case price (content map item 33, November 17, 2026).
   'handcrafted-pure-maple-syrup-butter-popcorn':
-    'Maple butter popcorn in 100 g bags, made in Vancouver with Canadian non-GMO corn and pure maple syrup. $4.99 a bag, or $3.25 a bag in a case of 44.',
+    'Maple butter popcorn in 100 g bags, made in Vancouver with non-GMO corn and pure maple syrup. $4.99 a bag, or $3.25 a bag in a case of 44.',
   // The size, grade and pack price lead, for "maple syrup 100ml" (content map item 31, November 16, 2026).
   'pure-maple-syrup-maple-leaf-bottle-100ml':
     'Pure maple syrup, 100 mL, in a glass maple leaf bottle. Canada Grade A, Dark Robust Taste. $11.99 a bottle, or $8.99 each in a pack of 48.',
   'pure-maple-syrup-maple-leaf-bottle-250ml':
-    'Our iconic 250ml maple leaf jar of pure maple syrup, Canada #1 Grade A Dark with a robust, rich taste. An ideal souvenir gift from Canada for friends and family.',
+    'Our iconic 250ml maple leaf jar of pure maple syrup, Canada Grade A Dark with a robust, rich taste. An ideal souvenir gift from Canada for friends and family.',
   'pure-maple-syrup-maple-leaf-bottle-50ml':
-    'Our iconic 50ml maple leaf jar of pure maple syrup, Canada #1 Grade A Dark with a robust, rich taste. An ideal souvenir gift from Canada for friends and family.',
+    'Our iconic 50ml maple leaf jar of pure maple syrup, Canada Grade A Dark with a robust, rich taste. An ideal souvenir gift from Canada for friends and family.',
 };
 
 // The claims a product page may make, by handle (October 2, 2026). A claim goes on
@@ -109,9 +109,11 @@ const META_OVERRIDES = {
 //   Shopify listings say "Certified Organic by EcoCert"). Not the maple sugar or
 //   the maple cream, whatever their Shopify names say, until Shawn confirms them.
 // - canada: the "Made in Canada" badge. The maple syrups (from one Quebec farm)
-//   and the popcorn (its Shopify listing calls it Canadian made). Never the tea,
+//   only. Never the tea,
 //   grown in Sri Lanka, or the coffee, grown in South America (Shawn, October 23, 2026), and never a product no
 //   source covers.
+// - vancouver: the "Made in Vancouver" badge. The popcorn, made in Vancouver
+//   (legal-risk cleanup, December 6, 2026: no unqualified "Made in Canada" on it).
 // - quebec: the "Origin: Quebec, Canada" row under Product Details. The maple
 //   syrups only.
 // No page says Non-GMO: no source supports it for the range.
@@ -123,7 +125,7 @@ const CLAIMS = {
   'pure-maple-syrup-maple-leaf-bottle-100ml': SYRUP,
   'pure-maple-syrup-maple-leaf-bottle-250ml': SYRUP,
   'pure-maple-syrup-jug-100ml': SYRUP,
-  'handcrafted-pure-maple-syrup-butter-popcorn': ['canada'],
+  'handcrafted-pure-maple-syrup-butter-popcorn': ['vancouver'],
 };
 const BADGES = {
   organic: `<div class="trust-badge">
@@ -133,6 +135,10 @@ const BADGES = {
   canada: `<div class="trust-badge">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 2C7 2 3 6 3 11c0 5 9 11 9 11s9-6 9-11c0-5-4-9-9-9z"/><circle cx="12" cy="11" r="3"/></svg>
               <span>Made in Canada</span>
+            </div>`,
+  vancouver: `<div class="trust-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 2C7 2 3 6 3 11c0 5 9 11 9 11s9-6 9-11c0-5-4-9-9-9z"/><circle cx="12" cy="11" r="3"/></svg>
+              <span>Made in Vancouver</span>
             </div>`,
 };
 const ORIGIN = { quebec: 'Quebec, Canada' };

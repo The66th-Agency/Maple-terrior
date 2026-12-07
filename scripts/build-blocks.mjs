@@ -87,9 +87,8 @@ const proof = () => `          <div class="flex flex-wrap items-center gap-x-5 g
 
 // ------------------------------------------------------------ LOGOS
 const LOGOS = [
-  ['costco.webp', 'Costco'], ['amazon.webp', 'Amazon'], ['walmart.webp', 'Walmart'],
-  ['save-on-foods.png', 'Save-On-Foods'], ['shoppers.webp', 'Shoppers Drug Mart'], ['homesense.webp', 'HomeSense'],
-  ['urban-fare.webp', 'Urban Fare'], ['nesters.png', 'Nesters Market'], ['canex.png', 'CANEX'],
+  // Costco only: no other retailer could be confirmed (legal-risk cleanup, December 6, 2026).
+  ['costco.webp', 'Costco'],
 ];
 const logoRow = (hidden) => LOGOS.map(([f, a]) =>
   `<img src="/assets/images/logos/${f}" alt="${hidden ? '' : a}" class="mt-strip-logo h-6 md:h-7 w-auto object-contain flex-shrink-0" loading="lazy">`).join('');

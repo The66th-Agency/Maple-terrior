@@ -403,7 +403,7 @@
           Why the dates move.
         </h2>
         <p class="reveal reveal-delay-2 text-cream/60 leading-relaxed max-w-[55ch]">
-          The University of Maine Cooperative Extension names temperature, air and time as the three things that wear stored syrup down. Each answer above is about one of them.
+          <a href="https://ohioline.osu.edu/factsheet/HYG-5522" rel="noopener" class="underline decoration-amber-warm/50 underline-offset-2 hover:text-cream transition-colors">Ohio State University Extension</a> names air, time and temperature as the three things that wear stored syrup down. Each answer above is about one of them.
         </p>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -413,7 +413,7 @@
         </div>
         <div class="reveal reveal-delay-1 why-card">
           <h3>The container</h3>
-          <p>Plastic lets a little air through. Purdue Extension says to finish syrup kept in plastic within three to six months, and the University of Maine found syrup in plastic can darken by a full grade in three months.</p>
+          <p>Plastic lets a little air through. Purdue Extension says to finish syrup kept in plastic within three to six months, and Ohio State University Extension says plastic lets in air, so the color and flavor can change over time.</p>
         </div>
         <div class="reveal reveal-delay-2 why-card">
           <h3>The freezer</h3>
@@ -558,7 +558,7 @@
           resLabel.textContent = 'What to do';
           resEl.textContent = 'Throw it out';
           whyEl.innerHTML = '<strong>Skimming and reboiling is not safe.</strong> The University of Maine Cooperative Extension warns that mold toxins can survive boiling.';
-          tipEl.innerHTML = '<strong>Next bottle, keep it in the fridge once it is open.</strong> Cold storage is what prevents surface mold.';
+          tipEl.innerHTML = '<strong>Next bottle, keep it in the fridge once it is open.</strong> Cold storage slows the growth of surface mold.';
           return;
         }
         if (state.place === 'freezer') {
@@ -571,8 +571,8 @@
         if (state.open && state.place === 'pantry') {
           resLabel.textContent = 'What to do';
           resEl.textContent = 'Put it in the fridge today';
-          whyEl.innerHTML = '<strong>An opened bottle at room temperature can grow mold on the surface.</strong> Pure maple syrup has no preservatives, so the fridge is what keeps it safe.';
-          tipEl.innerHTML = '<strong>Check the surface first.</strong> If it looks clean and smells like maple, move it to the fridge and switch the checker to Fridge for your date.';
+          whyEl.innerHTML = '<strong>An opened bottle at room temperature can grow mold on the surface.</strong> Pure maple syrup has no preservatives, so keep it in the fridge to slow mold.';
+          tipEl.innerHTML = '<strong>Check the surface first.</strong> If you see mold, throw the syrup out. If you do not, move it to the fridge and switch the checker to Fridge for your date.';
           return;
         }
         if (!d) { resLabel.textContent = 'Finish it by'; resEl.textContent = 'Enter a date'; whyEl.innerHTML = ''; tipEl.innerHTML = ''; return; }
@@ -596,7 +596,7 @@
         resLabel.textContent = 'Good until about';
         if (state.place === 'fridge') {
           resEl.textContent = fmt(addMonths(d, 12));
-          whyEl.innerHTML = '<strong>Sealed syrup in the fridge keeps up to a year,</strong> by Purdue Extension\'s guidance. A sealed bottle does not need the fridge; a cool, dry cupboard works too.';
+          whyEl.innerHTML = '<strong>Sealed syrup in the fridge keeps up to a year,</strong> by Purdue Extension\'s guidance. Maple from Canada says a sealed bottle also keeps in a cool, dry cupboard.';
         } else if (state.glass) {
           resLabel.textContent = 'How long it keeps';
           resEl.textContent = 'Several years';
@@ -608,7 +608,7 @@
         }
         tipEl.innerHTML = state.glass
           ? '<strong>Once you open it, it goes in the fridge,</strong> and the clock changes to 6 to 12 months.'
-          : '<strong>Plastic darkens over time,</strong> by as much as a grade in three months according to the University of Maine. That is a change in quality, not safety, and it happens fastest in plastic.';
+          : '<strong>Plastic darkens over time,</strong> because it lets a little air through, according to Ohio State University Extension. The color and flavor change first.';
       }
 
       function group(ids, onPick) {

@@ -49,7 +49,7 @@ const BLOG_CROSS_LINKS = {
     { after: /bottle|finish|product|taste|flavor|flavour/i, sentence: 'Anyone curious about how that finished product tastes can try our <a href="../product?handle=organic-pure-maple-syrup-250ml">organic single-origin maple syrup</a>, drawn from the same kind of Quebec sugar bush this article describes.' },
   ],
   "5-surprising-maple-syrup-benefits-you-need-to-know": [
-    { after: /antioxidant|compound|polyphenol|nutrient|zinc|manganese/i, sentence: 'These properties come through most clearly in pure, minimally processed syrup, the kind explored in detail in our <a href="from-sap-to-sweetness-a-complete-pure-maple-syrup-journey">guide to how maple syrup is made</a>.' },
+    { after: /antioxidant|compound|polyphenol|nutrient|zinc|manganese/i, sentence: 'Pure maple syrup is sap boiled down and nothing else. Our <a href="from-sap-to-sweetness-a-complete-pure-maple-syrup-journey">guide to how maple syrup is made</a> shows each step.' },
     { after: /recipe|cook|bak|use|substitut/i, sentence: 'If you want to put these benefits to work in the kitchen, <a href="15-unexpected-maple-syrup-uses-that-go-beyond-pancakes-2025-guide">15 unexpected maple syrup uses</a> goes well beyond the breakfast table.' },
     { after: /pure|organic|process|natural/i, sentence: 'Buyers who want minimally processed, certified-organic syrup can browse our <a href="../organic-maple-syrup">organic Canadian maple syrup line</a>, which carries Ecocert, Canada Organic, and USDA Organic certifications.' },
   ],
@@ -97,7 +97,7 @@ const BLOG_CROSS_LINKS = {
     { after: /wholesale|business|retail|distribut|opportunity/i, sentence: 'Businesses looking to capture some of that market can explore our <a href="../maple-syrup-wholesale">wholesale maple syrup program</a>, which serves retailers, restaurants, and corporate gift clients.' },
   ],
   "15-unexpected-maple-syrup-uses-that-go-beyond-pancakes-2025-guide": [
-    { after: /health|benefit|nutrient|antioxidant|zinc|manganese/i, sentence: 'The nutritional case for making that swap goes deeper than sweetness. <a href="5-surprising-maple-syrup-benefits-you-need-to-know">5 surprising maple syrup benefits</a> breaks down what the research actually shows.' },
+    { after: /health|benefit|nutrient|antioxidant|zinc|manganese/i, sentence: 'Maple syrup is still sugar. <a href="5-surprising-maple-syrup-benefits-you-need-to-know">Is maple syrup healthy?</a> sets out what the nutrition data says.' },
     { after: /grade|table|real|pure|authentic|quality/i, sentence: 'Anyone working through this list will want real maple syrup rather than table syrup. We stock the full grade range from golden to very dark in our <a href="../collections/premium-maple-syrup">premium maple syrup collection</a>. See also <a href="pure-maple-syrup-vs-table-syrup">pure maple syrup vs table syrup explained</a>.' },
   ],
   "the-truth-about-maple-syrup-hidden-uses-most-people-dont-know": [

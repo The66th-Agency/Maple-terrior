@@ -19,13 +19,14 @@ const TOKEN = '59618e3b6f5e626df6c5f527b4972d3d';
 const PER_CADDY = 35;
 const GRAMS = 34;
 
-// Order: Pure Maple first, then the flavors. "made" is each Shopify description's own wording.
+// Order: Pure Maple first, then the flavors. "made" started from each Shopify description; ingredient-origin
+// claims ("Canadian flour", "from Kyoto") were removed in the legal-risk cleanup of December 6, 2026.
 const FLAVORS = [
-  { handle: 'pure-maple-syrup-stroopwafels-caddy', name: 'Pure Maple', made: 'Canadian flour, sweetened with pure maple syrup. The maple taste on its own.' },
-  { handle: 'cocoa-chocolate-maple-stroopwafels-caddy', name: 'Chocolate Maple', made: 'Canadian-grown flour and pure cocoa, sweetened with maple syrup.' },
-  { handle: 'wild-blueberry-maple-stroopwafels-caddy', name: 'Blueberry Maple', made: 'Canadian flour and real wild blueberry powder, with maple syrup.' },
-  { handle: 'strawberry-cream-maple-stroopwafels-caddy', name: 'Strawberry Maple', made: 'Canadian-grown flour and pure strawberry powder, sweetened with maple syrup.' },
-  { handle: 'matcha-green-tea-maple-stroopwafels-caddy', name: 'Matcha Maple', made: 'Canadian flour, sea salt and matcha powder from Kyoto, sweetened with pure maple syrup.' },
+  { handle: 'pure-maple-syrup-stroopwafels-caddy', name: 'Pure Maple', made: 'Sweetened with pure maple syrup. The maple taste on its own.' },
+  { handle: 'cocoa-chocolate-maple-stroopwafels-caddy', name: 'Chocolate Maple', made: 'Pure cocoa, sweetened with maple syrup.' },
+  { handle: 'wild-blueberry-maple-stroopwafels-caddy', name: 'Blueberry Maple', made: 'Real wild blueberry powder, with maple syrup.' },
+  { handle: 'strawberry-cream-maple-stroopwafels-caddy', name: 'Strawberry Maple', made: 'Pure strawberry powder, sweetened with maple syrup.' },
+  { handle: 'matcha-green-tea-maple-stroopwafels-caddy', name: 'Matcha Maple', made: 'Sea salt and matcha powder, sweetened with pure maple syrup.' },
 ];
 
 // Real Loox reviews of the Pure Maple caddy, quoted word for word (scripts/build-reviews.mjs bakes them on that page).
@@ -186,7 +187,7 @@ function block(list, self) {
       <div class="cd-top mb-16 md:mb-24">
         <div>
           <h2 class="reveal font-display text-3xl md:text-4xl lg:text-5xl font-medium text-charcoal tracking-tight leading-tight mb-5">35 Stroopwafels in Every Caddy</h2>
-          <p class="reveal reveal-delay-1 cd-lede">Each caddy holds ${PER_CADDY} stroopwafels, and each ${GRAMS} g stroopwafel is sealed in its own wrapper, ${(PER_CADDY * GRAMS).toLocaleString('en-CA')} g in all. At ${money(one)} a caddy, that is about ${money(each)} a stroopwafel. All five flavors are made in Canada with Canadian flour and maple syrup.</p>
+          <p class="reveal reveal-delay-1 cd-lede">Each caddy holds ${PER_CADDY} stroopwafels, and each ${GRAMS} g stroopwafel is sealed in its own wrapper, ${(PER_CADDY * GRAMS).toLocaleString('en-CA')} g in all. At ${money(one)} a caddy, that is about ${money(each)} a stroopwafel. All five flavors are made in Ontario with pure maple syrup.</p>
           <div class="cd-facts reveal reveal-delay-2">
             <div class="cd-fact"><b>${PER_CADDY}</b><span>stroopwafels, each wrapped</span></div>
             <div class="cd-fact"><b>${GRAMS} g</b><span>each, ${(PER_CADDY * GRAMS).toLocaleString('en-CA')} g a caddy</span></div>
