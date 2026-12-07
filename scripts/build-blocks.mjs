@@ -88,6 +88,7 @@ const proof = () => `          <div class="flex flex-wrap items-center gap-x-5 g
 // ------------------------------------------------------------ LOGOS
 const LOGOS = [
   // Costco only: no other retailer could be confirmed (legal-risk cleanup, December 6, 2026).
+  // The strip shows the name as text, not Costco's logo, until Costco's permission to use its logo is on file (December 7, 2026).
   ['costco.webp', 'Costco'],
 ];
 const logoRow = (hidden) => LOGOS.map(([f, a]) =>
@@ -104,7 +105,7 @@ const logos = () => `  <section aria-label="Customer rating and retailers" class
     <div class="max-w-[1400px] mx-auto border-b border-warm-gray-200/40 py-5 flex flex-col md:flex-row md:items-center gap-4 md:gap-10">
       <p class="flex flex-wrap items-center gap-x-5 gap-y-2 flex-shrink-0 text-sm">${googleLine()}${looxLine()}</p>
       <span class="hidden md:block w-px h-6 bg-warm-gray-200 flex-shrink-0" aria-hidden="true"></span>
-      <p class="text-sm text-warm-gray-500 flex-shrink-0 flex items-center gap-3">Also sold at ${LOGOS.map(([f, a]) => `<img src="/assets/images/logos/${f}" alt="${a}" class="mt-strip-logo h-6 md:h-7 w-auto object-contain" loading="lazy">`).join('')}</p>
+      <p class="text-sm text-warm-gray-500 flex-shrink-0 flex items-center gap-3">Also sold at ${LOGOS.map(([, a]) => a).join(', ')}</p>
     </div>
   </section>`;
 
