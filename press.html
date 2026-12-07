@@ -67,11 +67,20 @@
     .eyebrow { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 600; }
     .asset-tile { transition: transform 0.5s cubic-bezier(0.32, 0.72, 0, 1), box-shadow 0.5s cubic-bezier(0.32, 0.72, 0, 1); }
     .asset-tile:hover { transform: translateY(-3px); box-shadow: 0 20px 40px -20px rgba(26,23,20,0.12); }
+    .press-card { transition: transform 0.5s cubic-bezier(0.32, 0.72, 0, 1), box-shadow 0.5s cubic-bezier(0.32, 0.72, 0, 1); }
+    .press-card:hover { transform: translateY(-3px); box-shadow: 0 20px 40px -20px rgba(26,23,20,0.14); }
+    .press-card__link::after { content: ''; position: absolute; inset: 0; border-radius: 2rem; }
+    .press-card__link:focus-visible { outline: none; }
+    .press-card:has(.press-card__link:focus-visible) { outline: 2px solid #C4841D; outline-offset: 4px; }
+    .press-card__photo { transition: transform 0.8s cubic-bezier(0.32, 0.72, 0, 1); }
+    .press-card:hover .press-card__photo { transform: scale(1.03); }
+    .press-card__cta svg { transition: transform 0.5s cubic-bezier(0.32, 0.72, 0, 1); }
+    .press-card:hover .press-card__cta svg { transform: translate(2px, -2px); }
 
     @media (prefers-reduced-motion: reduce) {
       .reveal { opacity: 1; transform: none; transition: none; }
-      .btn-premium, .nav-glass, .link-underline::after, .asset-tile { transition: none; }
-      .btn-premium:hover, .asset-tile:hover { transform: none; box-shadow: none; }
+      .btn-premium, .nav-glass, .link-underline::after, .asset-tile, .press-card, .press-card__cta svg, .press-card__photo { transition: none; }
+      .btn-premium:hover, .asset-tile:hover, .press-card:hover, .press-card:hover .press-card__cta svg, .press-card:hover .press-card__photo { transform: none; box-shadow: none; }
       * { scroll-behavior: auto !important; }
     }
   </style>
@@ -186,35 +195,39 @@
         <div class="md:col-span-8">
           <dl class="divide-y divide-warm-gray-200/60">
             <div class="reveal grid grid-cols-1 md:grid-cols-3 gap-2 md:gap-6 py-5">
-              <dt class="eyebrow text-warm-gray-400">Founded</dt>
+              <dt class="eyebrow text-warm-gray-600">Founded</dt>
               <dd class="md:col-span-2 text-charcoal leading-relaxed">1978, by Wayne Lytton and his wife Kaori. Their son Shawn runs the company as President, and three generations of the Lytton family work in the business.</dd>
             </div>
             <div class="reveal grid grid-cols-1 md:grid-cols-3 gap-2 md:gap-6 py-5">
-              <dt class="eyebrow text-warm-gray-400">Headquarters</dt>
+              <dt class="eyebrow text-warm-gray-600">Headquarters</dt>
               <dd class="md:col-span-2 text-charcoal leading-relaxed">9291 Shaughnessy Street, Vancouver, BC V6P 6P4. Online orders ship from here, and local pickup is free.</dd>
             </div>
             <div class="reveal grid grid-cols-1 md:grid-cols-3 gap-2 md:gap-6 py-5">
-              <dt class="eyebrow text-warm-gray-400">Origin</dt>
+              <dt class="eyebrow text-warm-gray-600">Origin</dt>
               <dd class="md:col-span-2 text-charcoal leading-relaxed">Single-origin syrup sourced from one farm in the Appalachian Mountains of Quebec.</dd>
             </div>
             <div class="reveal grid grid-cols-1 md:grid-cols-3 gap-2 md:gap-6 py-5">
-              <dt class="eyebrow text-warm-gray-400">Certifications</dt>
+              <dt class="eyebrow text-warm-gray-600">Certifications</dt>
               <dd class="md:col-span-2 text-charcoal leading-relaxed">Ecocert, Canada Organic and USDA Organic, for our organic maple syrup. The maple leaf bottles and jug are not organic.</dd>
             </div>
             <div class="reveal grid grid-cols-1 md:grid-cols-3 gap-2 md:gap-6 py-5">
-              <dt class="eyebrow text-warm-gray-400">Signature Product</dt>
+              <dt class="eyebrow text-warm-gray-600">Signature Product</dt>
               <dd class="md:col-span-2 text-charcoal leading-relaxed">Maple-leaf-shaped glass bottles. Also stroopwafels, chocolates, cookies, tea and coffee, and gift sets made with our maple syrup.</dd>
             </div>
             <div class="reveal grid grid-cols-1 md:grid-cols-3 gap-2 md:gap-6 py-5">
-              <dt class="eyebrow text-warm-gray-400">Events</dt>
+              <dt class="eyebrow text-warm-gray-600">Events</dt>
               <dd class="md:col-span-2 text-charcoal leading-relaxed">In-kind partner of the TED Conference in Vancouver in 2024, 2025 and 2026, giving <a href="/blog/maple-terroir-partners-with-ted2024-fueling-innovators-with-iconic-stroopwafels" class="underline underline-offset-2 hover:text-amber-deep">our stroopwafels for TED's attendees</a>.</dd>
             </div>
             <div class="reveal grid grid-cols-1 md:grid-cols-3 gap-2 md:gap-6 py-5">
-              <dt class="eyebrow text-warm-gray-400">Harvests</dt>
+              <dt class="eyebrow text-warm-gray-600">Community</dt>
+              <dd class="md:col-span-2 text-charcoal leading-relaxed">Shawn Lytton is a director of the Nikkei National Museum &amp; Cultural Centre.</dd>
+            </div>
+            <div class="reveal grid grid-cols-1 md:grid-cols-3 gap-2 md:gap-6 py-5">
+              <dt class="eyebrow text-warm-gray-600">Harvests</dt>
               <dd class="md:col-span-2 text-charcoal leading-relaxed">Early-season sap for the organic syrup and First Tap Nouveau (Canada Grade A Golden, Delicate Taste). Later-season sap for the maple leaf bottles and jug (Canada Grade A Dark, Robust Taste).</dd>
             </div>
             <div class="reveal grid grid-cols-1 md:grid-cols-3 gap-2 md:gap-6 py-5">
-              <dt class="eyebrow text-warm-gray-400">Distribution</dt>
+              <dt class="eyebrow text-warm-gray-600">Distribution</dt>
               <dd class="md:col-span-2 text-charcoal leading-relaxed">Online at mapleterroir.com, shipping to the ten Canadian provinces. In Canada through Costco, Amazon, Walmart, Save-On-Foods, Shoppers Drug Mart, HomeSense, Urban Fare, Nesters Market and CANEX. Exported to Japan, South Korea, China and Taiwan.</dd>
             </div>
           </dl>
@@ -227,20 +240,92 @@
   <!-- ═══════════════════════════════════════════════════════ -->
   <!-- IN THE PRESS                                            -->
   <!-- ═══════════════════════════════════════════════════════ -->
-  <section class="pb-16 md:pb-24 px-4 md:px-8">
+  <section class="pb-16 md:pb-24 px-4 md:px-8" aria-labelledby="press-coverage">
     <div class="max-w-[1400px] mx-auto">
-      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16">
-        <div class="md:col-span-4">
-          <h2 class="reveal reveal-delay-1 font-display text-3xl md:text-5xl font-medium text-charcoal tracking-tight leading-[1.1]">In the press.
+      <div class="grid grid-cols-1 xl:grid-cols-12 gap-8 xl:gap-16">
+        <div class="xl:col-span-4 xl:sticky xl:top-36 self-start">
+          <h2 id="press-coverage" class="reveal reveal-delay-1 font-display text-3xl md:text-5xl font-medium text-charcoal tracking-tight leading-[1.1]">In the press.
           </h2>
+          <p class="reveal reveal-delay-2 mt-5 text-warm-gray-600 leading-relaxed max-w-[36ch]">Interviews and stories about the Lytton family and the companies they built, in English and Japanese.</p>
         </div>
-        <div class="md:col-span-8">
-          <dl class="divide-y divide-warm-gray-200/60">
-            <div class="reveal grid grid-cols-1 md:grid-cols-3 gap-2 md:gap-6 py-5">
-              <dt class="eyebrow text-warm-gray-400">May 24, 2025</dt>
-              <dd class="md:col-span-2 text-charcoal leading-relaxed"><a href="https://sms-bridges.com/cheena-and-maple-terroir-bridging-canadian-products-to-japanese-markets/" rel="noopener" class="underline underline-offset-2 hover:text-amber-deep">Cheena and Maple Terroir: Bridging Canadian Products to Japanese Markets</a>, Bridges Magazine. An interview with Shawn Lytton on how the family business began and how it sells Canadian food in Japan.</dd>
+        <div class="xl:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5">
+
+          <article class="reveal press-card relative md:col-span-2 flex flex-col bg-white ring-1 ring-warm-gray-200/40 rounded-[2rem] p-7 md:p-10">
+            <div class="flex flex-col min-w-0">
+              <div class="flex items-baseline justify-between gap-4 border-b border-warm-gray-200/60 pb-4 mb-6 md:mb-8">
+                <p class="text-sm font-semibold text-charcoal">Bridges Magazine</p>
+                <p class="text-xs text-warm-gray-600 whitespace-nowrap"><time datetime="2025-05-24">May 24, 2025</time></p>
+              </div>
+              <h3 class="font-display text-2xl md:text-4xl font-medium text-charcoal tracking-tight leading-[1.15] max-w-[24ch] mb-4">
+                <a href="https://sms-bridges.com/cheena-and-maple-terroir-bridging-canadian-products-to-japanese-markets/" rel="noopener" class="press-card__link">Cheena and Maple Terroir: Bridging Canadian Products to Japanese Markets</a>
+              </h3>
+              <p class="text-warm-gray-600 leading-relaxed max-w-[58ch] mb-8">Shawn Lytton on how his parents met as students in Japan, opened a small shop in Vancouver, and built two family companies that sell Canadian smoked salmon and maple in Japan.</p>
+              <div class="mt-auto flex flex-wrap items-center gap-x-6 gap-y-3 text-sm font-medium">
+                <span class="press-card__cta inline-flex items-center gap-2 bg-charcoal text-cream rounded-full px-5 py-2.5">Read the interview
+                  <svg class="w-3 h-3" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <a href="https://sms-bridges.com/ja/cheena-and-maple-terroir-bridging-canadian-products-to-japanese-markets/" rel="noopener" hreflang="ja" class="relative z-10 underline underline-offset-4 decoration-warm-gray-300 text-charcoal hover:text-amber-deep">Read it in Japanese</a>
+              </div>
             </div>
-          </dl>
+            <div class="press-card__photo-wrap order-first mb-7 md:mb-8 overflow-hidden rounded-[1.5rem] bg-charcoal aspect-[16/10] md:aspect-[21/9]"><img src="/assets/images/story/lytton-three-generations-v2.webp" alt="Wayne, Shawn and Gavin Lytton, three generations of the family behind Maple Terroir" width="1000" height="932" loading="lazy" decoding="async" class="press-card__photo w-full h-full object-cover object-[50%_28%]"></div>
+          </article>
+
+          <article class="reveal reveal-delay-1 press-card relative flex flex-col bg-white ring-1 ring-warm-gray-200/40 rounded-[2rem] p-7 md:p-8">
+            <div class="flex items-baseline justify-between gap-4 border-b border-warm-gray-200/60 pb-4 mb-5">
+              <p class="text-sm font-semibold text-charcoal">Japan Canada Today</p>
+              <p class="text-xs text-warm-gray-600 whitespace-nowrap"><time datetime="2024-04-08">April 8, 2024</time></p>
+            </div>
+            <h3 class="font-display text-xl md:text-2xl font-medium text-charcoal tracking-tight leading-snug mb-3">
+              <a href="https://www.japancanadatoday.ca/2024/04/08/cheena-shawn-lytton-interview-2/" rel="noopener" hreflang="ja" class="press-card__link">Shawn Lytton interview, part 2</a>
+            </h3>
+            <p class="text-sm text-warm-gray-600 leading-relaxed mb-6">Where the Cheena name comes from, the family's first products, and a lighter maple syrup made for buyers in Japan.</p>
+            <p class="press-card__cta mt-auto inline-flex items-center gap-2 text-sm font-medium text-charcoal">In Japanese
+              <svg class="w-3 h-3" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </p>
+          </article>
+
+          <article class="reveal reveal-delay-2 press-card relative flex flex-col bg-white ring-1 ring-warm-gray-200/40 rounded-[2rem] p-7 md:p-8">
+            <div class="flex items-baseline justify-between gap-4 border-b border-warm-gray-200/60 pb-4 mb-5">
+              <p class="text-sm font-semibold text-charcoal">Japan Canada Today</p>
+              <p class="text-xs text-warm-gray-600 whitespace-nowrap"><time datetime="2024-01-01">January 1, 2024</time></p>
+            </div>
+            <h3 class="font-display text-xl md:text-2xl font-medium text-charcoal tracking-tight leading-snug mb-3">
+              <a href="https://www.japancanadatoday.ca/2024/01/01/cheena-shawn-lytton-interview-1/" rel="noopener" hreflang="ja" class="press-card__link">Shawn Lytton interview, part 1</a>
+            </h3>
+            <p class="text-sm text-warm-gray-600 leading-relaxed mb-6">Smoked salmon and maple syrup from a partner farm in Quebec, and the new maple stroopwafels and popcorn.</p>
+            <p class="press-card__cta mt-auto inline-flex items-center gap-2 text-sm font-medium text-charcoal">In Japanese
+              <svg class="w-3 h-3" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </p>
+          </article>
+
+          <article class="reveal press-card relative flex flex-col bg-white ring-1 ring-warm-gray-200/40 rounded-[2rem] p-7 md:p-8">
+            <div class="flex items-baseline justify-between gap-4 border-b border-warm-gray-200/60 pb-4 mb-5">
+              <p class="text-sm font-semibold text-charcoal">Vancouver Shinpo</p>
+              <p class="text-xs text-warm-gray-600 whitespace-nowrap"><time datetime="2022-12-22">December 22, 2022</time></p>
+            </div>
+            <h3 class="font-display text-xl md:text-2xl font-medium text-charcoal tracking-tight leading-snug mb-3">
+              <a href="https://www.vancouvershinpo.ca/community/community-news/2022/12/22/jccoc-komatsu-award-2022/" rel="noopener" hreflang="ja" class="press-card__link">A lifetime achievement award for Kaori and Wayne Lytton</a>
+            </h3>
+            <p class="text-sm text-warm-gray-600 leading-relaxed mb-6">The Japan Canada Chamber of Commerce honors the founders of Maple Terroir and Cheena.</p>
+            <p class="press-card__cta mt-auto inline-flex items-center gap-2 text-sm font-medium text-charcoal">In Japanese
+              <svg class="w-3 h-3" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </p>
+          </article>
+
+          <article class="reveal reveal-delay-1 press-card relative flex flex-col bg-white ring-1 ring-warm-gray-200/40 rounded-[2rem] p-7 md:p-8">
+            <div class="flex items-baseline justify-between gap-4 border-b border-warm-gray-200/60 pb-4 mb-5">
+              <p class="text-sm font-semibold text-charcoal">Richmond Sentinel</p>
+              <p class="text-xs text-warm-gray-600 whitespace-nowrap"><time datetime="2019-08-30">August 30, 2019</time></p>
+            </div>
+            <h3 class="font-display text-xl md:text-2xl font-medium text-charcoal tracking-tight leading-snug mb-3">
+              <a href="https://www.richmondsentinel.ca/article-detail/2570/new-food-arriving-at-yvr" rel="noopener" class="press-card__link">New food arriving at YVR</a>
+            </h3>
+            <p class="text-sm text-warm-gray-600 leading-relaxed mb-6">A food tour at Vancouver International Airport stops at Shawn Lytton's companies and the maple cream cookies sold at YVR.</p>
+            <p class="press-card__cta mt-auto inline-flex items-center gap-2 text-sm font-medium text-charcoal">Read the story
+              <svg class="w-3 h-3" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </p>
+          </article>
+
         </div>
       </div>
     </div>
