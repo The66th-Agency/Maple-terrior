@@ -600,6 +600,14 @@
       btnSap.addEventListener('click', function () { if (dir !== 'sap') setDir('sap'); });
       [speciesEl, unitEl].forEach(function (el) { el.addEventListener('change', update); });
       [amountEl, sugarEl].forEach(function (el) { el.addEventListener('input', update); });
+      // One click or tap selects the number, so typing replaces it. Before this, a click put the
+      // caret after the "43" and visitors triple-clicked to select it (PostHog rage clicks, 2026-12-09).
+      [amountEl, sugarEl].forEach(function (el) {
+        var fresh = false;
+        el.addEventListener('focus', function () { fresh = true; setTimeout(function () { try { el.select(); } catch (e) {} }, 0); });
+        el.addEventListener('click', function () { if (fresh) { fresh = false; try { el.select(); } catch (e) {} } });
+        el.addEventListener('blur', function () { fresh = false; });
+      });
       update();
     })();
   </script>

@@ -1005,8 +1005,13 @@
         b.addEventListener('click', function () {
           var f = $(b.getAttribute('data-for')), n = parseInt(f.value, 10);
           if (isNaN(n)) n = +f.min;
-          f.value = Math.min(+f.max, Math.max(+f.min, n + parseInt(b.getAttribute('data-step'), 10)));
-          say(''); render();
+          var want = n + parseInt(b.getAttribute('data-step'), 10), k = f.id.replace('oc-', '');
+          f.value = Math.min(+f.max, Math.max(+f.min, want));
+          // At a limit the button would otherwise do nothing, so say why, under that field.
+          if (want > +f.max) say(NAMES[k] + ' is at ' + num(+f.max) + ', the most the calculator takes.', k);
+          else if (want < +f.min) say(NAMES[k] + ' is at ' + f.min + ', the lowest the calculator takes.', k);
+          else say('');
+          render();
         });
       });
       // A value the calculator had to change on leaving the field is said out loud, under that field.

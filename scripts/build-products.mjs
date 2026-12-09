@@ -97,8 +97,9 @@ const META_OVERRIDES = {
     'Pure maple syrup, 100 mL, in a glass maple leaf bottle. Canada Grade A, Dark Robust Taste. $11.99 a bottle, or $8.99 each in a pack of 48.',
   'pure-maple-syrup-maple-leaf-bottle-250ml':
     'Our iconic 250ml maple leaf jar of pure maple syrup, Canada Grade A Dark with a robust, rich taste. An ideal souvenir gift from Canada for friends and family.',
+  // The size, the small-bottle cue and the pack price lead (STRENGTHEN SELLING, December 9, 2026).
   'pure-maple-syrup-maple-leaf-bottle-50ml':
-    'Our iconic 50ml maple leaf jar of pure maple syrup, Canada Grade A Dark with a robust, rich taste. An ideal souvenir gift from Canada for friends and family.',
+    'A mini maple leaf bottle of pure maple syrup, 50 mL (1.7 fl oz), Canada Grade A Dark. $7.99 a bottle, or $5.99 each in a pack of 48.',
 };
 
 // The claims a product page may make, by handle (October 2, 2026). A claim goes on

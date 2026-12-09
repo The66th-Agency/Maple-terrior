@@ -535,6 +535,14 @@
       btnToSyrup.addEventListener('click', function () { setDir('toSyrup'); });
       btnToSugar.addEventListener('click', function () { setDir('toSugar'); });
       amountEl.addEventListener('input', update);
+      // One click or tap selects the amount, so typing replaces it. Before this, a click put the
+      // caret after the "1" and visitors triple-clicked to select it (PostHog rage clicks, 2026-12-09).
+      (function (el) {
+        var fresh = false;
+        el.addEventListener('focus', function () { fresh = true; setTimeout(function () { try { el.select(); } catch (e) {} }, 0); });
+        el.addEventListener('click', function () { if (fresh) { fresh = false; try { el.select(); } catch (e) {} } });
+        el.addEventListener('blur', function () { fresh = false; });
+      })(amountEl);
       unitEl.addEventListener('change', update);
       update();
     })();
