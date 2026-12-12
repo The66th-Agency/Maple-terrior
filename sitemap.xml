@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Core pages -->
   <url><loc>https://mapleterroir.com/</loc><lastmod>2026-11-30</lastmod><priority>1.0</priority></url>
-  <url><loc>https://mapleterroir.com/products</loc><lastmod>2026-11-30</lastmod><priority>0.9</priority></url>
+  <url><loc>https://mapleterroir.com/products</loc><lastmod>2026-12-12</lastmod><priority>0.9</priority></url>
   <url><loc>https://mapleterroir.com/story</loc><lastmod>2026-11-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/terroir</loc><lastmod>2026-11-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/certifications</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
@@ -100,7 +100,7 @@
   <url><loc>https://mapleterroir.com/blog/the-truth-about-maple-syrup-hidden-uses-most-people-dont-know</loc><lastmod>2026-11-23</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/blog/the-hidden-truth-behind-real-maple-syrup-sap-values-2025-guide</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/blog/homemade-vs-store-bought-waffle-snacks-which-tastes-better-2025</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
-  <url><loc>https://mapleterroir.com/blog/the-complete-guide-to-canadian-maple-syrup</loc><lastmod>2026-11-16</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mapleterroir.com/blog/the-complete-guide-to-canadian-maple-syrup</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/blog/can-you-tap-any-maple-tree-the-truth-about-backyard-syrup-making</loc><lastmod>2026-11-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/blog/the-ultimate-guide-to-maple-sugar-why-chefs-and-foodies-love-this-secret-ingredient</loc><lastmod>2026-11-18</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/blog/15-unexpected-maple-syrup-uses-that-go-beyond-pancakes-2025-guide</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
@@ -387,7 +387,7 @@
   </url>
   <url>
     <loc>https://mapleterroir.com/blog/canadian-food-products</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
