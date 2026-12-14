@@ -176,7 +176,7 @@ window.MapleCart = (function () {
   function multiOn() { return !!(ms.on && ms.people.length); }
   var asking = -1; // which recipient's "Remove" waits for the buyer's yes
   // Back to one address, or an empty cart: the recipients are forgotten, so they don't come back.
-  function forgetPeople() { ms.on = false; ms.people = []; ms.alloc = {}; ms.active = 0; asking = -1; saveMulti(); }
+  function forgetPeople() { kept = {}; ms.on = false; ms.people = []; ms.alloc = {}; ms.active = 0; asking = -1; saveMulti(); }
   function blankPerson() { return { name: '', street: '', apt: '', city: '', prov: '', zip: '', phone: '', note: '', open: true }; }
   function postal(s) { return String(s == null ? '' : s).toUpperCase().replace(/[^A-Z0-9]/g, ''); }
   function zipOk(s) { return /^[ABCEGHJ-NPRSTVXY]\d[ABCEGHJ-NPRSTV-Z]\d[ABCEGHJ-NPRSTV-Z]\d$/.test(postal(s)); } // the letters Canada Post uses
@@ -213,7 +213,7 @@ window.MapleCart = (function () {
   // The changes go to Shopify one at a time: sent together (several items at once, as "Same items
   // as recipient 1" does), one could overwrite another and units came back or went missing
   // (QA, November 18, 2026).
-  var syncTimers = {}, syncing = {}, syncQueued = {}, syncChain = Promise.resolve();
+  var syncTimers = {}, syncing = {}, syncQueued = {}, syncChain = Promise.resolve(), kept = {};
   function syncQty(v) {
     syncing[v] = 1;
     clearTimeout(syncTimers[v]);
@@ -281,7 +281,8 @@ window.MapleCart = (function () {
       '<div class="cart-item-bottom"><div class="cart-item-qty"><button type="button" aria-label="One fewer">&minus;</button><span>' + q + '</span><button type="button" aria-label="One more">+</button></div>' +
       '<span class="cart-item-price">' + money2(unit * q) + '</span></div></div>';
     var b = row.querySelectorAll('.cart-item-qty button');
-    function step(d) { var a = ms.alloc[v.id]; a[i] = Math.max(0, a[i] + d); saveMulti(); syncQty(v.id); renderMulti(); }
+    if (!q) { b[0].disabled = true; b[0].style.opacity = '0.35'; b[0].style.cursor = 'default'; }
+    function step(d) { var a = ms.alloc[v.id]; a[i] = Math.max(0, a[i] + d); if (!a[i]) kept[v.id + ':' + i] = 1; saveMulti(); syncQty(v.id); renderMulti(); }
     b[0].addEventListener('click', function () { step(-1); });
     b[1].addEventListener('click', function () { step(1); });
     if (ms.people.length > 1) {
@@ -312,19 +313,23 @@ window.MapleCart = (function () {
         block.appendChild(addr);
         block.appendChild(btn('mtm-link', 'Change address', function () { p.open = true; saveMulti(); renderMulti(); }));
       }
-      var mine = lines.filter(function (l) { return (ms.alloc[l.merchandise.id] || [])[i] > 0; });
+      // A row the buyer stepped down to 0 stays in place, showing 0, until the drawer closes: when it
+      // vanished, the next item's − slid under the pointer and fast taps took a second item off this
+      // person (rage clicks on "One fewer", reproduced on production December 14, 2026).
+      var has = lines.filter(function (l) { return (ms.alloc[l.merchandise.id] || [])[i] > 0; });
+      var mine = lines.filter(function (l) { return (ms.alloc[l.merchandise.id] || [])[i] > 0 || kept[l.merchandise.id + ':' + i]; });
       mine.forEach(function (l) { block.appendChild(itemRow(l, i)); });
-      if (!mine.length) block.appendChild(mk('p', 'mtm-empty', 'Nothing for this person yet.'));
+      if (!has.length) block.appendChild(mk('p', 'mtm-empty', 'Nothing for this person yet.'));
       var acts = mk('div', 'mtm-acts');
       acts.appendChild(btn('mtm-btn', 'Add items', function () { ms.active = i; saveMulti(); toggle(); }));
-      if (i > 0 && !mine.length && lines.some(function (l) { return (ms.alloc[l.merchandise.id] || [])[0] > 0; })) {
+      if (i > 0 && !has.length && lines.some(function (l) { return (ms.alloc[l.merchandise.id] || [])[0] > 0; })) {
         acts.appendChild(btn('mtm-btn', 'Same items as recipient 1', function () {
           lines.forEach(function (l) { var a = ms.alloc[l.merchandise.id]; if (a && a[0]) { a[i] += a[0]; syncQty(l.merchandise.id); } });
           saveMulti(); renderMulti();
         }));
       }
       block.appendChild(acts);
-      if (mine.length) block.appendChild(mk('p', 'mtm-ship', cost.each[i] ? 'Delivery ' + money2(cost.each[i]) + '. Free when this person’s items reach $' + DELIVERY.free + '.' : 'Free delivery.'));
+      if (has.length) block.appendChild(mk('p', 'mtm-ship', cost.each[i] ? 'Delivery ' + money2(cost.each[i]) + '. Free when this person’s items reach $' + DELIVERY.free + '.' : 'Free delivery.'));
       var nid = 'mtm-note-' + i, nl = mk('label', 'mtm-label', 'Gift message (optional)'); nl.htmlFor = nid;
       var note = document.createElement('textarea'); note.id = nid; note.rows = 2; note.maxLength = 250; note.value = p.note || '';
       note.addEventListener('input', function () { p.note = note.value; saveMulti(); });
@@ -333,7 +338,7 @@ window.MapleCart = (function () {
         var ask = mk('div', 'mtm-ask'); ask.setAttribute('role', 'alert');
         ask.appendChild(mk('p', null, 'Remove ' + who(i) + '? Their items move to recipient 1.'));
         ask.appendChild(btn('mtm-btn', 'Remove', function () {
-          asking = -1;
+          asking = -1; kept = {};
           Object.keys(ms.alloc).forEach(function (v) { var a = ms.alloc[v]; if (i > 0) a[0] += a[i]; else a[1] += a[0]; a.splice(i, 1); }); // their items go to recipient 1 (to the next person when recipient 1 leaves)
           ms.people.splice(i, 1); ms.active = Math.min(ms.active || 0, ms.people.length - 1); saveMulti(); renderMulti();
         }));
@@ -451,7 +456,7 @@ window.MapleCart = (function () {
     }).catch(function () {});
   }
 
-  function toggle() { var overlay = document.getElementById('cart-overlay'); var drawer = document.getElementById('cart-drawer'); var isOpen = drawer.classList.contains('open'); drawer.classList.toggle('open'); overlay.classList.toggle('open'); document.body.style.overflow = isOpen ? '' : 'hidden'; if (!isOpen) renderDrawer(); }
+  function toggle() { kept = {}; var overlay = document.getElementById('cart-overlay'); var drawer = document.getElementById('cart-drawer'); var isOpen = drawer.classList.contains('open'); drawer.classList.toggle('open'); overlay.classList.toggle('open'); document.body.style.overflow = isOpen ? '' : 'hidden'; if (!isOpen) renderDrawer(); }
   // An add button that sits inside a product card's link (the older city and shop
   // pages build their cards that way) must not follow the link: stopPropagation in
   // the button's onclick stops the card's own handler but not the browser opening

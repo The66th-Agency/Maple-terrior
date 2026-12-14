@@ -23,7 +23,7 @@ const GRAMS = 34;
 // claims ("Canadian flour", "from Kyoto") were removed in the legal-risk cleanup of December 6, 2026.
 const FLAVORS = [
   { handle: 'pure-maple-syrup-stroopwafels-caddy', name: 'Pure Maple', made: 'Sweetened with pure maple syrup. The maple taste on its own.' },
-  { handle: 'cocoa-chocolate-maple-stroopwafels-caddy', name: 'Chocolate Maple', made: 'Pure cocoa, sweetened with maple syrup.' },
+  { handle: 'cocoa-chocolate-maple-stroopwafels-caddy', name: 'Chocolate Maple', made: 'Made with cocoa and a maple syrup filling.' },
   { handle: 'wild-blueberry-maple-stroopwafels-caddy', name: 'Blueberry Maple', made: 'Real wild blueberry powder, with maple syrup.' },
   { handle: 'strawberry-cream-maple-stroopwafels-caddy', name: 'Strawberry Maple', made: 'Pure strawberry powder, sweetened with maple syrup.' },
   { handle: 'matcha-green-tea-maple-stroopwafels-caddy', name: 'Matcha Maple', made: 'Sea salt and matcha powder, sweetened with pure maple syrup.' },

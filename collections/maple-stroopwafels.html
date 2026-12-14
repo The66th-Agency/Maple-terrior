@@ -27,7 +27,7 @@
     "url": "https://mapleterroir.com/collections/maple-stroopwafels",
     "description": "Maple stroopwafels made in Ontario with pure maple syrup, in five flavors: Pure Maple, Strawberry Maple, Blueberry Maple, Chocolate Maple and Matcha Maple. 35 individually wrapped stroopwafels to a caddy, $39.99.",
     "datePublished": "2026-03-28",
-    "dateModified": "2026-11-11",
+    "dateModified": "2026-12-14",
     "isPartOf": { "@type": "WebSite", "name": "Maple Terroir", "url": "https://mapleterroir.com" }
   }
   </script>
@@ -109,7 +109,7 @@
         "name": "Where can I buy maple stroopwafels in Canada?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Order them here, and we send them to every Canadian province. Standard delivery takes 3 to 9 business days for $19.99, and orders of $99 or more ship free, so three caddies at $119.97 ship free. Pickup at our facility on Shaughnessy Street in Vancouver is free. For Christmas, order by December 10 for delivery to any province."
+          "text": "Order them here, and we send them to every Canadian province. Standard delivery takes 3 to 9 business days for $19.99, and orders of $99 or more ship free, so three caddies at $119.97 ship free. Pickup at our facility on Shaughnessy Street in Vancouver is free."
         }
       }
     ]
@@ -171,9 +171,46 @@
     .filter-pill:hover { border-color: #C4841D; color: #1A1714; }
     .filter-pill.active { border-color: #C4841D; background: rgba(196,132,29,0.08); color: #1A1714; font-weight: 600; }
 
+    /* HERO BUY ROW (2026-12-14): the five caddies with price and add button in the first screen.
+       Chip and button from the /products hero buy row (2026-12-12), five across on desktop. */
+    .vb-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+    .vb-chip { display: flex; align-items: center; gap: 12px; padding: 8px; border-radius: 1.25rem; background: #fff; color: #1A1714; box-shadow: 0 0 0 1px rgba(26,23,20,0.08); }
+    .vb-chip[hidden] { display: none; }
+    .vb-chip img { width: 52px; height: 52px; border-radius: 0.9rem; background: #F1E9DC; flex: none; object-fit: cover; }
+    .vb-chip-text { min-width: 0; flex: 1; display: flex; flex-direction: column; justify-content: center; }
+    .vb-chip-name { display: flex; align-items: flex-end; min-height: 44px; padding-bottom: 1px; font-size: 13px; font-weight: 600; line-height: 1.25; color: #1A1714; }
+    .vb-chip-name:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .vb-chip-sub { display: block; font-size: 12px; color: #5A5249; margin-top: 1px; }
+    .vb-add { display: inline-flex; align-items: center; justify-content: center; white-space: nowrap; flex: none; min-height: 44px; min-width: 44px; padding: 0 16px; border-radius: 999px; background: #1A1714; color: #FDFBF7; font-size: 13px; font-weight: 600; border: 0; cursor: pointer; transition: background-color .2s ease, transform .2s ease; }
+    .vb-add:hover { background: #C4841D; color: #1A1714; }
+    .vb-add:active { transform: scale(0.97); }
+    .vb-add:focus-visible { outline: 2px solid #C4841D; outline-offset: 3px; }
+    .vb-add.added { background: #5A5249; color: #FDFBF7; }
+    .vb-compare { display: inline-flex; align-items: center; min-height: 44px; margin: 4px 0 8px; font-size: 14px; font-weight: 500; color: #1A1714; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: rgba(26,23,20,0.3); }
+    .vb-compare:hover { text-decoration-color: #C4841D; }
+    /* Five across only has room for the photos from 1440px; between 1180 and 1439 the chips drop the photo so names and prices stay on one line (measured 2026-12-14) */
+    @media (min-width: 1180px) and (max-width: 1439px) { .vb-chip img { display: none; } .vb-chip { padding-left: 14px; } .vb-chip-name, .vb-chip-sub { white-space: nowrap; } }
+    /* 768 to 1179: five across, each chip stacked (name, price, full-width Add), so no half-width column sits beside empty space */
+    @media (min-width: 768px) and (max-width: 1179px) {
+      .vb-row { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+      .vb-chip { flex-direction: column; align-items: stretch; gap: 4px; padding: 10px; }
+      .vb-chip img { display: none; }
+      .vb-chip-name { white-space: nowrap; }
+      .vb-chip-sub { white-space: nowrap; margin-bottom: 6px; }
+      .vb-add { width: 100%; padding: 0 8px; }
+    }
+    @media (max-width: 767px) { .vb-row { grid-template-columns: minmax(0, 1fr); max-width: 520px; gap: 8px; } }
+    @media (max-width: 560px) {
+      .vb-row { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+      .vb-chip { padding: 6px 6px 6px 8px; }
+      .vb-chip img { width: 44px; height: 44px; }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       .skeleton { animation: none; }
       .product-card:hover { transform: none; }
+      .vb-add { transition: none; }
+      .vb-add:active { transform: none; }
     }
   </style>
 </head>
@@ -260,12 +297,41 @@
       <!-- CRUMBS:END -->
       <h1 class="font-display text-4xl md:text-6xl lg:text-7xl font-medium text-charcoal tracking-tight leading-[1.08] max-w-4xl mb-4">Maple Stroopwafels</h1>
       <p class="text-warm-gray-600 leading-relaxed max-w-[60ch] text-lg mb-5">Maple stroopwafels made in Ontario with a filling sweetened with pure maple syrup, in five flavors. Every caddy holds 35 individually wrapped stroopwafels for $39.99, about $1.14 each, and a box of four to try costs $8.99.</p>
-      <p class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm mb-3">
+      <p class="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm mb-5">
         <span class="inline-flex gap-0.5 text-amber-warm" role="img" aria-label="4.98 out of 5 stars"><svg viewBox="0 0 24 24" aria-hidden="true" class="w-4 h-4 fill-current"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" class="w-4 h-4 fill-current"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" class="w-4 h-4 fill-current"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" class="w-4 h-4 fill-current"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" class="w-4 h-4 fill-current"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z"/></svg></span>
         <span class="text-charcoal font-medium">4.98 out of 5</span>
         <a href="#reviews" class="text-warm-gray-600 underline underline-offset-4 hover:text-amber-warm">45 customer reviews of our five caddies</a>
       </p>
-      <p class="text-xs text-warm-gray-400 mb-10">Published March 28, 2026 &middot; Updated November 11, 2026</p>
+      <!-- HERO BUY ROW (2026-12-14, runs/specs/maple-stroopwafels-collection-2026-12-14): prices and variants from the Storefront API that day; sold-out chips hide on load -->
+      <div class="vb-row" data-hero-buy role="group" aria-label="Add a caddy of stroopwafels to your cart">
+        <div class="vb-chip" data-stock-variant="gid://shopify/ProductVariant/42579003408633">
+          <img src="/assets/images/cards/pure-maple-syrup-stroopwafels-caddy.webp" alt="" width="104" height="104">
+          <span class="vb-chip-text"><a href="/products/pure-maple-syrup-stroopwafels-caddy" class="vb-chip-name">Pure Maple</a><span class="vb-chip-sub">Caddy of 35 &middot; <span data-price>$39.99</span></span></span>
+          <button type="button" class="vb-add" data-variant-id="gid://shopify/ProductVariant/42579003408633" onclick="MapleCart.addFromBtn(this)" aria-label="Add a Pure Maple Syrup Stroopwafels caddy to cart">Add</button>
+        </div>
+        <div class="vb-chip" data-stock-variant="gid://shopify/ProductVariant/42579029197049">
+          <img src="/assets/images/cards/strawberry-cream-maple-stroopwafels-caddy.webp" alt="" width="104" height="104">
+          <span class="vb-chip-text"><a href="/products/strawberry-cream-maple-stroopwafels-caddy" class="vb-chip-name">Strawberry Maple</a><span class="vb-chip-sub">Caddy of 35 &middot; <span data-price>$39.99</span></span></span>
+          <button type="button" class="vb-add" data-variant-id="gid://shopify/ProductVariant/42579029197049" onclick="MapleCart.addFromBtn(this)" aria-label="Add a Strawberry Maple Stroopwafels caddy to cart">Add</button>
+        </div>
+        <div class="vb-chip" data-stock-variant="gid://shopify/ProductVariant/42579042271481">
+          <img src="/assets/images/cards/wild-blueberry-maple-stroopwafels-caddy.webp?v=2" alt="" width="104" height="104">
+          <span class="vb-chip-text"><a href="/products/wild-blueberry-maple-stroopwafels-caddy" class="vb-chip-name">Blueberry Maple</a><span class="vb-chip-sub">Caddy of 35 &middot; <span data-price>$39.99</span></span></span>
+          <button type="button" class="vb-add" data-variant-id="gid://shopify/ProductVariant/42579042271481" onclick="MapleCart.addFromBtn(this)" aria-label="Add a Blueberry Maple Stroopwafels caddy to cart">Add</button>
+        </div>
+        <div class="vb-chip" data-stock-variant="gid://shopify/ProductVariant/42578985779449">
+          <img src="/assets/images/cards/cocoa-chocolate-maple-stroopwafels-caddy.webp" alt="" width="104" height="104">
+          <span class="vb-chip-text"><a href="/products/cocoa-chocolate-maple-stroopwafels-caddy" class="vb-chip-name">Chocolate Maple</a><span class="vb-chip-sub">Caddy of 35 &middot; <span data-price>$39.99</span></span></span>
+          <button type="button" class="vb-add" data-variant-id="gid://shopify/ProductVariant/42578985779449" onclick="MapleCart.addFromBtn(this)" aria-label="Add a Chocolate Maple Stroopwafels caddy to cart">Add</button>
+        </div>
+        <div class="vb-chip" data-stock-variant="gid://shopify/ProductVariant/42579018121465">
+          <img src="/assets/images/cards/matcha-green-tea-maple-stroopwafels-caddy.webp" alt="" width="104" height="104">
+          <span class="vb-chip-text"><a href="/products/matcha-green-tea-maple-stroopwafels-caddy" class="vb-chip-name">Matcha Maple</a><span class="vb-chip-sub">Caddy of 35 &middot; <span data-price>$39.99</span></span></span>
+          <button type="button" class="vb-add" data-variant-id="gid://shopify/ProductVariant/42579018121465" onclick="MapleCart.addFromBtn(this)" aria-label="Add a Matcha Maple Stroopwafels caddy to cart">Add</button>
+        </div>
+      </div>
+      <a href="#flavors" class="vb-compare">Compare the five flavors</a>
+      <p class="text-xs text-warm-gray-400 mb-10">Published March 28, 2026 &middot; Updated December 14, 2026</p>
 
       <!-- Collection filter pills -->
       <div class="flex flex-wrap gap-2 mb-4">
@@ -561,7 +627,7 @@
             <svg class="w-5 h-5 text-warm-gray-400 flex-shrink-0 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
           </summary>
           <div class="px-6 pb-5 text-sm text-warm-gray-600 leading-relaxed">
-            <p>Order them here, and we send them to every Canadian province. Standard delivery takes 3 to 9 business days for $19.99, and orders of $99 or more ship free, so three caddies at $119.97 ship free. Pickup at our facility on Shaughnessy Street in Vancouver is free. For Christmas, order by December 10 for delivery to any province.</p>
+            <p>Order them here, and we send them to every Canadian province. Standard delivery takes 3 to 9 business days for $19.99, and orders of $99 or more ship free, so three caddies at $119.97 ship free. Pickup at our facility on Shaughnessy Street in Vancouver is free.</p>
           </div>
         </details>
       </div>
@@ -775,10 +841,33 @@
     window.addEventListener('resize', function () { clearTimeout(_eqT); _eqT = setTimeout(equalizeTitleWrapping, 150); });
 
     loadCollection();
+
+    // Hero buy row: show Shopify's current price and hide any caddy that has sold out since the page was written
+    // (pattern from /products, 2026-12-12). If the query fails, the baked $39.99 stays.
+    (function () {
+      var ids = [];
+      document.querySelectorAll('[data-hero-buy] [data-stock-variant]').forEach(function (el) { ids.push(el.getAttribute('data-stock-variant')); });
+      if (!ids.length) return;
+      fetch(STOREFRONT_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'X-Shopify-Storefront-Access-Token': STOREFRONT_TOKEN },
+        body: JSON.stringify({ query: 'query($ids:[ID!]!){nodes(ids:$ids){... on ProductVariant{id availableForSale price{amount}}}}', variables: { ids: ids } })
+      }).then(function (r) { return r.json(); }).then(function (j) {
+        (j.data && j.data.nodes || []).forEach(function (n) {
+          if (!n) return;
+          document.querySelectorAll('[data-hero-buy] [data-stock-variant="' + n.id + '"]').forEach(function (el) {
+            if (!n.availableForSale) { el.hidden = true; return; }
+            var amt = n.price && parseFloat(n.price.amount);
+            var p = el.querySelector('[data-price]');
+            if (p && amt > 0) p.textContent = '$' + amt.toFixed(2);
+          });
+        });
+      }).catch(function () {});
+    })();
   </script>
 
 
-  <script src="/assets/cart.js?v=1d0317b2"></script>
+  <script src="/assets/cart.js?v=77f9fbed"></script>
   <script>
 // ── Shopify Cart ──────────────────────────────────────────
   </script>

@@ -73,8 +73,9 @@ const META_OVERRIDES = {
   // The caddy's count and price each lead, for the brand searches that reach it (content map item 27, November 13, 2026).
   'pure-maple-syrup-stroopwafels-caddy':
     'A caddy of 35 individually wrapped 34 g maple syrup stroopwafels for $39.99, about $1.14 each. Made in Ontario. Kosher and non-GMO.',
+  // Count, cocoa and price lead, for "chocolate stroopwafel" (STRENGTHEN SELLING, December 14, 2026).
   'cocoa-chocolate-maple-stroopwafels-caddy':
-    'Chocolate Maple Stroopwafels: individually wrapped 34g stroopwafels made with flour and pure cocoa, sweetened with maple syrup.',
+    'Chocolate Maple Stroopwafels: a caddy of 35 individually wrapped 34 g stroopwafels made with cocoa and a maple syrup filling, for $39.99, about $1.14 each.',
   // "Maple tea" leads, for the search (840 a month, Mangools, November 6, 2026); the rest is Shawn's.
   'maple-ceylon-tea':
     'Maple tea: premium Ceylon dried non-GMO black tea leaves from Sri Lanka, blended with Maple Terroir pure maple syrup and pure maple extract packed in Canada.',
