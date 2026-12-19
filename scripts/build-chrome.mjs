@@ -167,6 +167,15 @@ function bakeCrumbs(h, rel) {
   return h.slice(0, start) + indent + crumbsHtml(trail, { dark, layout, indent }) + "\n" + h.slice(h.lastIndexOf("\n", h1 - 1) + 1);
 }
 
+function bakeMain(h, rel) {
+  const menu = span(h, /<div id="mobile-menu"/, "div");
+  const foot = h.search(/(?:[ \t]*<!-- FOOTER -->\s*)?[ \t]*<footer\b/);
+  if (!menu || foot < menu[1]) { drift.push(`${rel}: no place for <main>`); return h; }
+  const body = h.slice(menu[1], foot).replace(/\n[ \t]*<\/?main>[ \t]*(?=\n)/g, "");
+  if (/<\/?main\b/.test(body)) { drift.push(`${rel}: a <main> inside the page's own content`); return h; }
+  return `${h.slice(0, menu[1])}\n  <main>${body.trimEnd()}\n  </main>\n\n${h.slice(foot)}`;
+}
+
 let changed = 0, drift = [];
 for (const file of pages(ROOT)) {
   const rel = relative(ROOT, file);
@@ -222,6 +231,10 @@ for (const file of pages(ROOT)) {
 
   // 4. the breadcrumb
   h = bakeCrumbs(h, rel);
+
+  // 5. one <main> around the page's own content, from the end of the mobile menu to the
+  // footer, so screen readers and AI agents can tell the content from the nav and footer.
+  h = bakeMain(h, rel);
 
   if (h !== before) {
     changed++;
