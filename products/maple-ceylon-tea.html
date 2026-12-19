@@ -320,7 +320,7 @@
 
 
           <!-- PDP-TASTE (maple tea, November 6, 2026: the Shopify description and the box) --><p class="text-base md:text-lg text-warm-gray-600 leading-relaxed mb-3 max-w-[34rem]">Maple tea made with Ceylon black tea from Sri Lanka and pure maple syrup: a sweet, smoky maple aroma and a caramel taste. 15 pyramid tea bags in every box.</p>
-          <p class="text-xs text-warm-gray-500 mb-5">Published <time datetime="2026-05-29">May 29, 2026</time> &middot; Last updated <time datetime="2026-11-06">November 6, 2026</time></p>
+          <p class="text-xs text-warm-gray-500 mb-5">Published <time datetime="2026-05-29">May 29, 2026</time> &middot; Last updated <time datetime="2026-12-19">December 19, 2026</time></p>
           <div class="flex items-center gap-3 mb-6">
             <span id="product-price" class="font-display text-2xl md:text-3xl font-medium text-charcoal">$8.99</span>
           </div>
@@ -442,7 +442,7 @@
         <div class="st-anat-col">
           <div class="st-note reveal" data-n="1">
             <h3><span class="st-num">1</span>Ceylon black tea</h3>
-            <p>Ceylon tea is tea grown in Sri Lanka, and the box calls ours premium mountain grown.</p>
+            <p>Grown in Sri Lanka. The box calls it premium mountain grown.</p>
           </div>
           <div class="st-note reveal reveal-delay-1" data-n="2">
             <h3><span class="st-num">2</span>Real maple in the blend</h3>
@@ -484,6 +484,108 @@
   </section>
   <!-- ANATOMY:END -->
 
+  <!-- PDP-CEYLON:START (this tea beside plain Ceylon tea, and the packs by the cup, December 19, 2026. A build-products.mjs update leaves this block alone; sources in active/maple-terroir/agent/runs/specs/maple-ceylon-tea-2026-12-19/BRIEF.md) -->
+  <style>
+    .tc-t { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.55; }
+    .tc-t th, .tc-t td { text-align: left; vertical-align: top; padding: 16px 20px; border-top: 1px solid #EDE8DF; }
+    .tc-t { table-layout: fixed; }
+    .tc-t thead td { border-top: 0; width: 7.5rem; }
+    .tc-t thead th { border-top: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 20px; line-height: 1.25; color: #1A1714; padding-bottom: 18px; }
+    .tc-t tbody th { color: #1A1714; font-weight: 600; padding-left: 0; width: 7.5rem; }
+    .tc-t td { color: #5A5249; }
+    .tc-t .is-ours { background: #F5EBDB; color: #1A1714; }
+    .tc-t thead .is-ours { border-radius: 1.25rem 1.25rem 0 0; }
+    .tc-t tbody tr:last-child .is-ours { border-radius: 0 0 1.25rem 1.25rem; }
+    .tc-packs { display: grid; background: #F5EBDB; border-radius: 2rem; overflow: hidden; }
+    .tc-packs figure { margin: 0; position: relative; }
+    .tc-packs figcaption { position: absolute; left: 12px; bottom: 12px; right: 12px; width: fit-content; background: rgba(253,251,247,.92); color: #5A5249; border-radius: .75rem; padding: 5px 10px; font-size: 12px; line-height: 1.4; }
+    .tc-packs img { display: block; width: 100%; height: 100%; object-fit: cover; aspect-ratio: 1 / 1; }
+    .tc-body { padding: 28px 20px 24px; align-self: center; }
+    .tc-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; align-items: center; padding: 16px 0; border-top: 1px solid rgba(26,23,20,.12); }
+    .tc-row b { display: flex; flex-wrap: wrap; gap: 0 .75rem; font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 20px; line-height: 1.25; color: #1A1714; }
+    .tc-row span { display: block; font-size: 14px; line-height: 1.5; color: #5A5249; }
+    .tc-row strong { font-weight: 500; color: #7A5210; }
+    .tc-add { min-height: 44px; min-width: 6.5rem; padding: 0 1.1rem; border-radius: 100px; border: 0; background: #1A1714; color: #FDFBF7; font-size: 14px; font-weight: 600; white-space: nowrap; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: .4rem; transition: background .3s; }
+    .tc-add:hover { background: #8B5E14; }
+    .tc-add:focus-visible { outline: 2px solid #C4841D; outline-offset: 3px; }
+    .tc-add:disabled { background: #D9D1C4; color: #5A5249; cursor: not-allowed; }
+    @media (min-width: 768px) { .tc-body { padding: 36px 40px; } }
+    @media (min-width: 1024px) { .tc-packs { grid-template-columns: 5fr 7fr; } .tc-packs img { aspect-ratio: auto; } .tc-body { padding: 48px 56px; } }
+    @media (max-width: 639px) {
+      .tc-t, .tc-t tbody, .tc-t thead { display: block; }
+      .tc-t tr { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid #EDE8DF; }
+      .tc-t thead tr { border-top: 0; }
+      .tc-t thead td { display: none; }
+      .tc-t thead th { font-size: 18px; padding: 14px 12px 10px; }
+      .tc-t tbody th { grid-column: 1 / -1; width: auto; border-top: 0; padding: 14px 12px 2px; background: linear-gradient(90deg, #F5EBDB 50%, transparent 50%); }
+      .tc-t tbody td { border-top: 0; padding: 4px 12px 16px; font-size: 14px; }
+    }
+    #ceylon h2, #ceylon p, .tc-t th, .tc-t td { text-wrap: pretty; }
+    #ceylon h2, .tc-t th, .tc-t td { text-wrap: balance; }
+    @media (min-width: 640px) and (max-width: 1023px) { .tc-packs img { aspect-ratio: 5 / 4; object-position: 50% 0; } }
+    @media (min-width: 1024px) and (max-width: 1279px) { .tc-packs { grid-template-columns: 1fr 1fr; } .tc-body { padding: 32px; } .tc-packs img { object-position: 100% 50%; } }
+    @media (prefers-reduced-motion: reduce) { .tc-add { transition: none; } }
+  </style>
+  <section id="ceylon" class="scroll-mt-28 py-16 md:py-24 px-4 md:px-8">
+    <div class="max-w-[1400px] mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+        <div class="lg:col-span-5 tb-copy">
+          <h2 class="font-display text-3xl md:text-4xl lg:text-5xl font-medium text-charcoal tracking-tight leading-tight mb-5">What Makes This Ceylon Tea Different</h2>
+          <p class="text-warm-gray-600 leading-relaxed max-w-[52ch] mb-4">Ceylon tea is tea grown in Sri Lanka, and a plain Ceylon is the leaf on its own. Ours is Ceylon black tea blended with pure maple syrup and pure maple&nbsp;extract.</p>
+          <p class="text-warm-gray-600 leading-relaxed max-w-[52ch] mb-4">The maple is there for flavor. The box counts 1 calorie in a 236 mL cup, so stir in a little maple syrup if you like your tea&nbsp;sweet.</p>
+          <p class="text-warm-gray-600 leading-relaxed max-w-[52ch]">Our <a href="/blog/ceylon-tea-guide">guide to Ceylon tea</a> covers the seven regions it grows in and how each one&nbsp;tastes.</p>
+        </div>
+        <div class="lg:col-span-7">
+          <table class="tc-t" role="table">
+            <caption class="sr-only">Maple Ceylon Tea beside a plain Ceylon black tea</caption>
+            <thead role="rowgroup"><tr role="row"><td></td><th scope="col" role="columnheader" class="is-ours">Maple Ceylon Tea</th><th scope="col" role="columnheader">Plain Ceylon tea</th></tr></thead>
+            <tbody role="rowgroup">
+              <tr role="row"><th scope="row" role="rowheader">In the bag</th><td role="cell" class="is-ours">Ceylon black tea, pure maple syrup and pure maple&nbsp;extract</td><td role="cell">Ceylon black tea</td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Taste</th><td role="cell" class="is-ours">A sweet, smoky maple aroma and a caramel&nbsp;taste</td><td role="cell">The leaf alone: golden and fragrant from high gardens, strong with good color from low&nbsp;ones</td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Brewing</th><td role="cell" class="is-ours">90 to 98&deg;C for 3&nbsp;to&nbsp;4&nbsp;minutes, with or without&nbsp;milk</td><td role="cell">The same way</td></tr>
+              <tr role="row"><th scope="row" role="rowheader">Choose it for</th><td role="cell" class="is-ours">A cup that smells and tastes of maple before you add anything to&nbsp;it</td><td role="cell">Tasting only the&nbsp;tea</td></tr>
+            </tbody>
+          </table>
+          <p class="text-warm-gray-600 mt-5 max-w-[70ch] tb-copy" style="font-size:12.5px;line-height:1.6">Taste by height: <a href="https://www.srilankabusiness.com/tea/about-tea" rel="nofollow noopener" target="_blank">Sri Lanka Export Development Board</a>. Brewing and milk: <a href="https://www.tea.co.uk/make-a-perfect-brew" rel="nofollow noopener" target="_blank">UK Tea and Infusions Association</a>. Checked December&nbsp;19,&nbsp;2026.</p>
+        </div>
+      </div>
+
+      <div id="packs" class="scroll-mt-40 tc-packs mt-14 md:mt-20">
+        <figure><img src="/assets/images/products/maple-ceylon-tea-cup-and-box.webp" alt="A glass cup of copper-colored maple tea with a pyramid tea bag on the saucer, beside a green box of Maple Terroir Maple Ceylon Tea, loose black tea leaves and half a lemon" width="1300" height="1300" loading="lazy" decoding="async"><figcaption>Illustration made from a photo of our box</figcaption></figure>
+        <div class="tc-body">
+          <h2 class="font-display text-2xl md:text-3xl lg:text-4xl font-medium text-charcoal tracking-tight leading-tight mb-3">What a Cup Costs</h2>
+          <p class="text-warm-gray-600 leading-relaxed max-w-[56ch] mb-6 tb-copy">Each box holds 15 Ceylon tea bags and one bag makes one cup, so the more boxes in the pack, the less each cup costs. Buying to resell? Ask for our <a href="/shop/maple-syrup-wholesale">trade price&nbsp;list</a>.</p>
+          <div class="tc-row"><div><b>1 box <strong data-tea-price>$8.99</strong></b><span>15 cups, about <span data-tea-cup style="display:inline">$0.60</span> a&nbsp;cup</span></div><button type="button" class="tc-add" data-tea-pack="1" data-variant-id="gid://shopify/ProductVariant/45815601922297" onclick="MapleCart.addFromBtn(this)" aria-label="Add 1 box of Maple Ceylon Tea to cart">Add 1 box</button></div>
+          <div class="tc-row"><div><b>12 boxes <strong data-tea-price>$97.20</strong></b><span>180 cups, about <span data-tea-cup style="display:inline">$0.54</span> a&nbsp;cup<span data-tea-save style="display:inline">, save&nbsp;10%</span></span></div><button type="button" class="tc-add" data-tea-pack="12" data-variant-id="gid://shopify/ProductVariant/42521313542393" onclick="MapleCart.addFromBtn(this)" aria-label="Add a case of 12 boxes of Maple Ceylon Tea to cart">Add 12</button></div>
+          <div class="tc-row"><div><b>24 boxes <strong data-tea-price>$183.60</strong></b><span>360 cups, about <span data-tea-cup style="display:inline">$0.51</span> a&nbsp;cup<span data-tea-save style="display:inline">, save&nbsp;15%</span></span></div><button type="button" class="tc-add" data-tea-pack="24" data-variant-id="gid://shopify/ProductVariant/42521313575161" onclick="MapleCart.addFromBtn(this)" aria-label="Add a case of 24 boxes of Maple Ceylon Tea to cart">Add 24</button></div>
+          <div class="tc-row"><div><b>40 boxes <strong data-tea-price>$288.00</strong></b><span>600 cups, about <span data-tea-cup style="display:inline">$0.48</span> a&nbsp;cup<span data-tea-save style="display:inline">, save&nbsp;20%</span></span></div><button type="button" class="tc-add" data-tea-pack="40" data-variant-id="gid://shopify/ProductVariant/42521313640697" onclick="MapleCart.addFromBtn(this)" aria-label="Add a case of 40 boxes of Maple Ceylon Tea to cart">Add 40</button></div>
+        </div>
+      </div>
+    </div>
+    <script>
+      // The pack buttons at the top are drawn from Shopify on load; these rows copy their prices. cart.js marks a sold-out button.
+      (function () {
+        var picker = document.getElementById('variant-picker'); if (!picker) return;
+        function sync() {
+          var one = 0;
+          picker.querySelectorAll('.variant-btn').forEach(function (v) {
+            var add = document.querySelector('[data-tea-pack][data-variant-id="' + v.dataset.variantId + '"]'); if (!add) return;
+            var row = add.parentNode, price = parseFloat(v.dataset.price);
+            if (price) {
+              row.querySelector('[data-tea-price]').textContent = '$' + price.toFixed(2);
+              row.querySelector('[data-tea-cup]').textContent = '$' + (price / (15 * add.dataset.teaPack)).toFixed(2);
+              if (add.dataset.teaPack === '1') one = price;
+              var save = row.querySelector('[data-tea-save]'), pct = one ? Math.round((1 - price / add.dataset.teaPack / one) * 100) : 0;
+              if (save) save.textContent = pct > 0 ? ', save\u00a0' + pct + '%' : '';
+            }
+          });
+        }
+        new MutationObserver(sync).observe(picker, { childList: true }); sync();
+      })();
+    </script>
+  </section>
+  <!-- PDP-CEYLON:END -->
+
   <!-- PDP-BREW:START (maple tea: what is in it and how to brew it, November 6, 2026. A build-products.mjs re-run removes this block; sources in active/maple-terroir/agent/runs/specs/maple-ceylon-tea/RESEARCH.md) -->
   <style>
     .tb-spec div { display: grid; grid-template-columns: 7.5rem 1fr; gap: 16px; padding: 14px 0; border-top: 1px solid #EDE8DF; font-size: 14px; line-height: 1.6; }
@@ -520,22 +622,21 @@
           <div><dt>Caffeine</dt><dd>30 to 50 mg in a 237 mL cup of brewed black or green tea, Health Canada&rsquo;s general figure for tea</dd></div>
           <div><dt>Calories</dt><dd>1 in a 236 mL cup, from the nutrition facts on the box</dd></div>
           <div><dt>In the box</dt><dd>15 pyramid tea bags, 30 g</dd></div>
-          <div><dt>Price</dt><dd>$8.99 a box, or $7.20 a box in a case of 40</dd></div>
         </dl>
       </div>
       <div class="lg:col-span-7 order-1">
         <h2 class="reveal font-display text-3xl md:text-4xl lg:text-5xl font-medium text-charcoal tracking-tight leading-tight mb-5">How to Brew Maple Tea</h2>
-        <p class="reveal reveal-delay-1 text-warm-gray-600 leading-relaxed max-w-[56ch] mb-8 tb-copy">Maple tea brews like any black tea: hot water, one bag and a few minutes. The maple is in the leaves, so the cup smells of maple before you add anything.</p>
+        <p class="reveal reveal-delay-1 text-warm-gray-600 leading-relaxed max-w-[56ch] mb-8 tb-copy">Maple tea brews like any black tea: hot water, one bag and a few minutes.</p>
         <div class="reveal reveal-delay-1 rounded-[2rem] bg-charcoal p-6 md:p-10">
           <ol class="tb-steps">
             <li class="tb-step"><div><h3>Heat the water</h3><p>Bring fresh water to 90 to 98&deg;C, just off the boil.</p>
               <div class="tb-scale" aria-hidden="true"><div class="tb-track"><span class="tb-band" style="left:90%;right:2%"></span></div><div class="tb-ticks"><span>0&deg;C</span><span>50&deg;C</span><span>90 to 98&deg;C</span></div></div></div></li>
             <li class="tb-step"><div><h3>Steep one bag for 3 to 4 minutes</h3><p>One pyramid bag makes one cup. Take the bag out when the time is up.</p>
-              <div class="tb-scale" aria-hidden="true"><div class="tb-track"><span class="tb-band" style="left:60%;right:20%"></span></div><div class="tb-ticks"><span>0 min</span><span>3 to 4 min</span><span>5 min</span></div></div></div></li>
+              <div class="tb-scale" aria-hidden="true"><div class="tb-track"><span class="tb-band" style="left:60%;right:20%"></span></div><div class="tb-ticks"><span>0 min</span><span style="position:relative;left:20%">3 to 4 min</span><span>5 min</span></div></div></div></li>
             <li class="tb-step"><div><h3>Finish it your way</h3><p>Drink it plain, add milk once the bag is out, or stir in a spoonful of our <a href="/shop/maple-sugar">maple sugar</a> or a little <a href="/shop/canadian-maple-syrup">maple syrup</a> for a sweeter cup.</p></div></li>
             <li class="tb-step"><div><h3>Or pour it over ice</h3><p>Steep the bags in water just off the boil for 3 to 5 minutes, the method the Sri Lanka Tea Board uses for its iced tea lemonade, then let the tea cool and pour it over ice.</p></div></li>
           </ol>
-          <p class="tb-src">Water temperature, steeping time and milk: the <a href="https://www.tea.co.uk/make-a-perfect-brew" rel="nofollow noopener" target="_blank">UK Tea and Infusions Association</a>, which gives 90 to 98&deg;C for black tea and 3 to 4 minutes for Ceylon teas. Iced tea: the <a href="https://www.pureceylontea.com/" rel="nofollow noopener" target="_blank">Sri Lanka Tea Board</a>. Caffeine: <a href="https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/food-additives/caffeine-foods/foods.html" rel="nofollow noopener" target="_blank">Health Canada</a>. All checked November 6, 2026.</p>
+          <p class="tb-src">Water temperature, steeping time and milk: the <a href="https://www.tea.co.uk/make-a-perfect-brew" rel="nofollow noopener" target="_blank">UK Tea and Infusions Association</a>, which gives 90 to 98&deg;C for black tea and 3 to 4 minutes for Ceylon teas. Iced tea: the <a href="https://www.pureceylontea.com/" rel="nofollow noopener" target="_blank">Sri Lanka Tea Board</a>. Caffeine: <a href="https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/food-additives/caffeine-foods/foods.html" rel="nofollow noopener" target="_blank">Health Canada</a>. Iced tea checked November 6, 2026; the rest December 19, 2026.</p>
         </div>
       </div>
     </div>
@@ -577,17 +678,17 @@
       <div id="faq-list" class="lg:col-span-8">
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>What is maple tea?</span><span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2v8M2 6h8"/></svg></span></button><div class="faq-a"><div class="faq-a-inner tb-copy">Maple tea is black tea flavored with maple. Ours is Ceylon black tea from Sri Lanka, blended in Canada with pure maple syrup and pure maple extract, and packed in 15 pyramid tea bags to a box.</div></div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>Does maple tea have caffeine?</span><span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2v8M2 6h8"/></svg></span></button><div class="faq-a"><div class="faq-a-inner tb-copy">Yes. Our maple tea is a black tea, and black tea has caffeine. Health Canada lists 30 to 50 mg in a 237 mL cup of brewed black or green tea; that is its general figure for tea, and we have not had this blend tested. Health Canada recommends no more than 400 mg of caffeine a day for adults, and 300 mg for people who are pregnant, planning a pregnancy or breastfeeding.</div></div></div>
-        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>Where is the tea grown?</span><span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2v8M2 6h8"/></svg></span></button><div class="faq-a"><div class="faq-a-inner tb-copy">In Sri Lanka. Ceylon tea is tea grown in Sri Lanka, and the Sri Lanka Tea Board names seven tea regions on the island. Our box calls this tea premium mountain grown. The leaves are blended with maple in Canada.</div></div></div>
-        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>Is maple tea sweet?</span><span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2v8M2 6h8"/></svg></span></button><div class="faq-a"><div class="faq-a-inner tb-copy">It smells and tastes of maple, with a caramel note. The nutrition facts on the box count 1 calorie and 0.1 g of carbohydrate in a 236 mL cup, so the maple brings flavor and almost no sugar. For a sweeter cup, stir in a spoonful of <a href="/shop/maple-sugar">maple sugar</a> or a little maple syrup.</div></div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>Where is the tea grown?</span><span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2v8M2 6h8"/></svg></span></button><div class="faq-a"><div class="faq-a-inner tb-copy">In Sri Lanka. Ceylon tea is tea grown in Sri Lanka, and the Sri Lanka Tea Board names <a href="/blog/ceylon-tea-guide#regions">seven tea regions</a> on the island. Our box calls this tea premium mountain grown and does not name a region. The leaves are blended with maple in Canada.</div></div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>Is maple tea sweet?</span><span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2v8M2 6h8"/></svg></span></button><div class="faq-a"><div class="faq-a-inner tb-copy">It smells and tastes of maple, with a caramel note. The nutrition facts on the box count 1 calorie and 0.1 g of carbohydrate in a 236 mL cup, so the maple brings flavor and almost no sugar. For a sweeter cup, stir in a spoonful of <a href="/shop/maple-sugar">maple sugar</a> or a little maple syrup. Our guide to the <a href="/blog/best-maple-syrup-for-tea">best maple syrup for tea</a> says which grade suits tea with milk and which suits it plain.</div></div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>How do I brew maple tea?</span><span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2v8M2 6h8"/></svg></span></button><div class="faq-a"><div class="faq-a-inner tb-copy">Use one bag per cup and water at 90 to 98&deg;C, and steep it for 3 to 4 minutes, the range the UK Tea and Infusions Association gives for black tea and Ceylon teas. Take the bag out before you add milk. For iced tea, steep it for 3 to 5 minutes in water just off the boil, then cool it and pour it over ice.</div></div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>How many cups are in a box?</span><span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2v8M2 6h8"/></svg></span></button><div class="faq-a"><div class="faq-a-inner tb-copy">15. Each box holds 15 pyramid tea bags, 30 g in all, and one bag makes one cup.</div></div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>Is maple tea organic?</span><span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2v8M2 6h8"/></svg></span></button><div class="faq-a"><div class="faq-a-inner tb-copy">Our organic certifications from Ecocert, Canada Organic and USDA Organic cover our two organic maple syrups. The tea is not certified organic.</div></div></div>
-        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>Can I buy maple tea by the case?</span><span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2v8M2 6h8"/></svg></span></button><div class="faq-a"><div class="faq-a-inner tb-copy">Yes. One box is $8.99. A case of 12 is $97.20, or $8.10 a box (10 percent off); 24 is $183.60, or $7.65 a box (15 percent off); and 40 is $288.00, or $7.20 a box (20 percent off). Choose the pack above the Add to Cart button.</div></div></div>
+        <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>Is Maple Ceylon Tea pure Ceylon tea?</span><span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2v8M2 6h8"/></svg></span></button><div class="faq-a"><div class="faq-a-inner tb-copy">No, it is a maple tea. The tea in it is Ceylon black tea from Sri Lanka, blended with pure maple syrup and pure maple extract. It is blended and packed in Canada, so the box does not carry the Sri Lanka Tea Board's Lion Logo, which is kept for tea packed in Sri Lanka.</div></div></div>
         <div class="faq-item"><button class="faq-q" onclick="toggleFaq(this)"><span>What is your return policy?</span><span class="faq-icon"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 2v8M2 6h8"/></svg></span></button><div class="faq-a"><div class="faq-a-inner tb-copy">If an item arrives damaged or defective, email info@mapleterroir.com within 7 days of delivery and we will replace it or refund it. Because these are food products, we cannot accept returns of opened items or returns for a change of mind.</div></div></div>
       </div>
     </div>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is maple tea?", "acceptedAnswer": {"@type": "Answer", "text": "Maple tea is black tea flavored with maple. Ours is Ceylon black tea from Sri Lanka, blended in Canada with pure maple syrup and pure maple extract, and packed in 15 pyramid tea bags to a box."}}, {"@type": "Question", "name": "Does maple tea have caffeine?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Our maple tea is a black tea, and black tea has caffeine. Health Canada lists 30 to 50 mg in a 237 mL cup of brewed black or green tea; that is its general figure for tea, and we have not had this blend tested. Health Canada recommends no more than 400 mg of caffeine a day for adults, and 300 mg for people who are pregnant, planning a pregnancy or breastfeeding."}}, {"@type": "Question", "name": "Where is the tea grown?", "acceptedAnswer": {"@type": "Answer", "text": "In Sri Lanka. Ceylon tea is tea grown in Sri Lanka, and the Sri Lanka Tea Board names seven tea regions on the island. Our box calls this tea premium mountain grown. The leaves are blended with maple in Canada."}}, {"@type": "Question", "name": "Is maple tea sweet?", "acceptedAnswer": {"@type": "Answer", "text": "It smells and tastes of maple, with a caramel note. The nutrition facts on the box count 1 calorie and 0.1 g of carbohydrate in a 236 mL cup, so the maple brings flavor and almost no sugar. For a sweeter cup, stir in a spoonful of maple sugar or a little maple syrup."}}, {"@type": "Question", "name": "How do I brew maple tea?", "acceptedAnswer": {"@type": "Answer", "text": "Use one bag per cup and water at 90 to 98°C, and steep it for 3 to 4 minutes, the range the UK Tea and Infusions Association gives for black tea and Ceylon teas. Take the bag out before you add milk. For iced tea, steep it for 3 to 5 minutes in water just off the boil, then cool it and pour it over ice."}}, {"@type": "Question", "name": "How many cups are in a box?", "acceptedAnswer": {"@type": "Answer", "text": "15. Each box holds 15 pyramid tea bags, 30 g in all, and one bag makes one cup."}}, {"@type": "Question", "name": "Is maple tea organic?", "acceptedAnswer": {"@type": "Answer", "text": "Our organic certifications from Ecocert, Canada Organic and USDA Organic cover our two organic maple syrups. The tea is not certified organic."}}, {"@type": "Question", "name": "Can I buy maple tea by the case?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. One box is $8.99. A case of 12 is $97.20, or $8.10 a box (10 percent off); 24 is $183.60, or $7.65 a box (15 percent off); and 40 is $288.00, or $7.20 a box (20 percent off). Choose the pack above the Add to Cart button."}}, {"@type": "Question", "name": "What is your return policy?", "acceptedAnswer": {"@type": "Answer", "text": "If an item arrives damaged or defective, email info@mapleterroir.com within 7 days of delivery and we will replace it or refund it. Because these are food products, we cannot accept returns of opened items or returns for a change of mind."}}]}</script>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Maple Ceylon Tea | Maple Terroir", "url": "https://mapleterroir.com/products/maple-ceylon-tea", "datePublished": "2026-05-29", "dateModified": "2026-11-06", "isPartOf": {"@type": "WebSite", "name": "Maple Terroir", "url": "https://mapleterroir.com"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is maple tea?", "acceptedAnswer": {"@type": "Answer", "text": "Maple tea is black tea flavored with maple. Ours is Ceylon black tea from Sri Lanka, blended in Canada with pure maple syrup and pure maple extract, and packed in 15 pyramid tea bags to a box."}}, {"@type": "Question", "name": "Does maple tea have caffeine?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Our maple tea is a black tea, and black tea has caffeine. Health Canada lists 30 to 50 mg in a 237 mL cup of brewed black or green tea; that is its general figure for tea, and we have not had this blend tested. Health Canada recommends no more than 400 mg of caffeine a day for adults, and 300 mg for people who are pregnant, planning a pregnancy or breastfeeding."}}, {"@type": "Question", "name": "Where is the tea grown?", "acceptedAnswer": {"@type": "Answer", "text": "In Sri Lanka. Ceylon tea is tea grown in Sri Lanka, and the Sri Lanka Tea Board names seven tea regions on the island. Our box calls this tea premium mountain grown and does not name a region. The leaves are blended with maple in Canada."}}, {"@type": "Question", "name": "Is maple tea sweet?", "acceptedAnswer": {"@type": "Answer", "text": "It smells and tastes of maple, with a caramel note. The nutrition facts on the box count 1 calorie and 0.1 g of carbohydrate in a 236 mL cup, so the maple brings flavor and almost no sugar. For a sweeter cup, stir in a spoonful of maple sugar or a little maple syrup. Our guide to the best maple syrup for tea says which grade suits tea with milk and which suits it plain."}}, {"@type": "Question", "name": "How do I brew maple tea?", "acceptedAnswer": {"@type": "Answer", "text": "Use one bag per cup and water at 90 to 98°C, and steep it for 3 to 4 minutes, the range the UK Tea and Infusions Association gives for black tea and Ceylon teas. Take the bag out before you add milk. For iced tea, steep it for 3 to 5 minutes in water just off the boil, then cool it and pour it over ice."}}, {"@type": "Question", "name": "How many cups are in a box?", "acceptedAnswer": {"@type": "Answer", "text": "15. Each box holds 15 pyramid tea bags, 30 g in all, and one bag makes one cup."}}, {"@type": "Question", "name": "Is maple tea organic?", "acceptedAnswer": {"@type": "Answer", "text": "Our organic certifications from Ecocert, Canada Organic and USDA Organic cover our two organic maple syrups. The tea is not certified organic."}}, {"@type": "Question", "name": "Is Maple Ceylon Tea pure Ceylon tea?", "acceptedAnswer": {"@type": "Answer", "text": "No, it is a maple tea. The tea in it is Ceylon black tea from Sri Lanka, blended with pure maple syrup and pure maple extract. It is blended and packed in Canada, so the box does not carry the Sri Lanka Tea Board's Lion Logo, which is kept for tea packed in Sri Lanka."}}, {"@type": "Question", "name": "What is your return policy?", "acceptedAnswer": {"@type": "Answer", "text": "If an item arrives damaged or defective, email info@mapleterroir.com within 7 days of delivery and we will replace it or refund it. Because these are food products, we cannot accept returns of opened items or returns for a change of mind."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Maple Ceylon Tea | Maple Terroir", "url": "https://mapleterroir.com/products/maple-ceylon-tea", "datePublished": "2026-05-29", "dateModified": "2026-12-19", "isPartOf": {"@type": "WebSite", "name": "Maple Terroir", "url": "https://mapleterroir.com"}}</script>
   </section>
   <!-- PDP-FAQ:END -->
 

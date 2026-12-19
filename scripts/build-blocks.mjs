@@ -174,7 +174,7 @@ const ANATOMY = {
   // premium mountain grown), the Shopify description (Sri Lanka leaves, maple syrup
   // and maple extract, the tasting note), the Sri Lanka Tea Board on Ceylon tea.
   tea: { handle: 'maple-ceylon-tea', variant: '45815601922297', size: '30 g', title: 'What Is in Our Maple Tea', pdpTitle: 'What Is in This Box', intro: 'Maple tea is black tea blended with maple. Here is what is in each box of ours.', alt: 'A box of Maple Terroir Maple Ceylon Tea, premium mountain grown, with falling maple leaves on a green box and 15 pyramid tea bags printed at the bottom', more: 'Save by the case', notes: [
-    { t: 'Ceylon black tea', p: 'Ceylon tea is tea grown in Sri Lanka, and the box calls ours premium mountain grown.', at: [66.8, 55.4] },
+    { t: 'Ceylon black tea', p: 'Grown in Sri Lanka. The box calls it premium mountain grown.', at: [66.8, 55.4] },
     { t: 'Real maple in the blend', p: 'The leaves are blended with pure maple syrup and pure maple extract in Canada.', at: [52, 40] },
     { t: 'A sweet maple aroma', p: 'Our tasting note: a sweet, smoky maple aroma, a caramel taste and a bright copper color in the cup.', at: [44, 69.5] },
     { t: '15 pyramid tea bags', p: '30 g of tea in 15 pyramid bags, one bag to a cup.', at: [61.5, 85.2] },
