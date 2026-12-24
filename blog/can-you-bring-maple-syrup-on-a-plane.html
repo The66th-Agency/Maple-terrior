@@ -193,7 +193,7 @@
     @media (min-width: 768px) { .pl-lede p { font-size: 1.25rem; } }
     .pl-lede strong { color: #1A1714; font-weight: 600; }
     .pl-hero-fig { margin: 0; }
-    .pl-hero-img { border-radius: 2rem; overflow: hidden; background: #F1E9DC; aspect-ratio: 1 / 1; max-height: 560px; }
+    .pl-hero-img { border-radius: 2rem; overflow: hidden; background: #F1E9DC; aspect-ratio: 1 / 1; max-height: 560px; box-shadow: 0 0 0 1px rgba(214,206,194,.55); }
     .pl-hero-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .pl-hero-fig figcaption { margin-top: .75rem; }
     @media (max-width: 1023px) { .pl-hero-img { aspect-ratio: 4 / 3; } .pl-hero-img img { object-position: 50% 45%; } }
@@ -299,8 +299,8 @@
     .pl-solid { background: #F6F1E9; border-radius: 2rem; padding: 1.5rem; margin-top: 1.25rem; display: grid; gap: 1.5rem; }
     @media (min-width: 640px) { .pl-solid { padding: 2rem 2.25rem; } }
     @media (min-width: 900px) { .pl-solid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 3rem; align-items: start; padding: 2.5rem 2.75rem; } }
-    .pl-solid h3 { font-family: 'Fraunces', Georgia, serif; font-size: 1.3rem; font-weight: 500; color: #1A1714; line-height: 1.2; }
-    .pl-solid h3 { font-size: 1.6rem; }
+    .pl-solid-text h3 { font-family: 'Fraunces', Georgia, serif; font-size: 1.6rem; font-weight: 500; color: #1A1714; line-height: 1.2; }
+    .pl-solid [data-shelf] h3 { overflow-wrap: anywhere; }
     .pl-solid-text > p:not(.ct-fine) { font-size: 1rem; line-height: 1.65; color: #5A5249; margin-top: .7rem; }
     .pl-solid-text > p a { color: #9A6612; text-decoration: underline; text-underline-offset: 3px; font-weight: 500; }
     .pl-solid .ct-fine { margin-top: .9rem; }
@@ -339,7 +339,11 @@
     /* duty-free */
     .pl-duty { display: grid; gap: 1rem; }
     @media (min-width: 900px) { .pl-duty { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; } .pl-duty-intro { grid-column: 1 / -1; } }
-    @media (min-width: 1200px) { .pl-duty { grid-template-columns: minmax(0, 4fr) minmax(0, 4fr) minmax(0, 4fr); gap: 1.5rem; align-items: start; } .pl-duty-intro { grid-column: auto; padding-right: 1rem; } }
+    @media (min-width: 1200px) { .pl-duty { grid-template-columns: minmax(0, 4fr) minmax(0, 4fr) minmax(0, 4fr); gap: 1.5rem; align-items: stretch; } .pl-duty-intro { grid-column: auto; padding-right: 1rem; } }
+    .pl-list { list-style: none; margin: .8rem 0 0; padding: 0; display: grid; gap: .6rem; }
+    .pl-list li { position: relative; padding-left: 1.6rem; font-size: .95rem; line-height: 1.55; color: #3A332C; }
+    .pl-list li::before { content: ""; position: absolute; left: 0; top: .3rem; width: .9rem; height: .9rem; border-radius: 999px; background: #C4841D; }
+    .ct-cup .pl-list + p { margin-top: 1rem; }
     .pl-duty-intro .ct-body { max-width: 640px; }
     .ct-cup { background: #fff; border-radius: 2rem; box-shadow: 0 0 0 1px rgba(214,206,194,.55); padding: 1.6rem 1.5rem 1.7rem; }
     @media (min-width: 768px) { .ct-cup { padding: 2.1rem 2.25rem 2.2rem; } }
@@ -774,12 +778,25 @@
         </div>
         <article class="ct-cup reveal">
           <h3>Leaving a Canadian Airport</h3>
-          <p>You may be asked to surrender duty-free liquids if they do not pass screening, if you opened the bag yourself before screening, if the clerk packed them improperly or left out the itemized receipt, if the retailer did not use an official security bag, or if more than 48 hours have passed since the purchase.</p>
+          <p>You may be asked to surrender duty-free liquids if:</p>
+          <ul class="pl-list">
+            <li>they do not pass screening</li>
+            <li>you opened the bag yourself before screening</li>
+            <li>the clerk packed them improperly or left out the itemized receipt</li>
+            <li>the retailer did not use an official security bag</li>
+            <li>more than 48 hours have passed since the purchase</li>
+          </ul>
           <p>The risk comes at a connection. CATSA warns that duty-free liquids may be intercepted if you go through screening at a connecting airport in another country, or at several airports over two days. If they do not clear, you can surrender them, move them to your checked bag if possible and time permits, or send them by mail, cargo or courier.</p>
         </article>
         <article class="ct-cup reveal reveal-delay-1">
           <h3>Connecting in the United States</h3>
-          <p>For a connection in the United States, the Transportation Security Administration (TSA) lets you carry duty-free liquids over 100 mL in your carry-on if they were bought outside the United States and you are on a connecting flight to the United States, the retailer packed them in a transparent, secure, tamper-evident bag that shows no tampering, and you have the original receipt from a purchase within 48 hours. The items must still be screened and cleared. TSA still recommends packing liquids over 100 mL in your checked bag, even in a sealed bag.</p>
+          <p>For a connection in the United States, the Transportation Security Administration (TSA) lets you carry duty-free liquids over 100 mL in your carry-on if:</p>
+          <ul class="pl-list">
+            <li>they were bought outside the United States and you are on a connecting flight to the United States</li>
+            <li>the retailer packed them in a transparent, secure, tamper-evident bag that shows no tampering</li>
+            <li>you have the original receipt from a purchase within 48 hours</li>
+          </ul>
+          <p>The items must still be screened and cleared. TSA still recommends packing liquids over 100 mL in your checked bag, even in a sealed bag.</p>
         </article>
       </div>
       <p class="ct-fine mt-5 max-w-[900px]">Sources: <a href="https://www.catsa-acsta.gc.ca/en/duty-free-purchases" rel="nofollow noopener" target="_blank">CATSA duty-free purchases</a> and <a href="https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule" rel="nofollow noopener" target="_blank">TSA liquids, aerosols and gels rule</a>, read December 23, 2026.</p>
