@@ -6,7 +6,7 @@
   <url><loc>https://mapleterroir.com/story</loc><lastmod>2026-11-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/terroir</loc><lastmod>2026-11-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/certifications</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
-  <url><loc>https://mapleterroir.com/tools/</loc><lastmod>2026-11-16</lastmod><priority>0.8</priority></url>
+  <url><loc>https://mapleterroir.com/tools/</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
   <url><loc>https://mapleterroir.com/tools/sugar-to-maple-syrup-conversion</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/press</loc><priority>0.6</priority></url>
   <url><loc>https://mapleterroir.com/contact</loc><priority>0.6</priority></url>
@@ -29,16 +29,16 @@
   <url><loc>https://mapleterroir.com/locations-we-serve/canada/buy-maple-syrup-calgary</loc><lastmod>2026-11-22</lastmod><priority>0.8</priority></url>
   <!-- Static blog posts (CF Pages served, not Shopify) -->
   <url><loc>https://mapleterroir.com/blog/best-canadian-gifts-2026</loc><lastmod>2026-12-24</lastmod><priority>0.9</priority></url>
-  <url><loc>https://mapleterroir.com/blog/best-canadian-maple-syrup-brands-2026</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
+  <url><loc>https://mapleterroir.com/blog/best-canadian-maple-syrup-brands-2026</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
   <url><loc>https://mapleterroir.com/blog/grade-a-vs-grade-b-maple-syrup</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
-  <url><loc>https://mapleterroir.com/blog/quebec-vs-vermont-maple-syrup</loc><lastmod>2026-11-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mapleterroir.com/blog/quebec-vs-vermont-maple-syrup</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/blog/organic-vs-conventional-maple-syrup</loc><lastmod>2026-11-16</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/blog/pure-maple-syrup-vs-table-syrup</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/blog/does-maple-syrup-go-bad-shelf-life-storage</loc><lastmod>2026-12-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/blog/maple-syrup-vs-honey</loc><lastmod>2026-11-23</lastmod><priority>0.7</priority></url>
   <!-- Collection pages -->
   <url><loc>https://mapleterroir.com/collections/premium-maple-syrup</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
-  <url><loc>https://mapleterroir.com/collections/maple-stroopwafels</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
+  <url><loc>https://mapleterroir.com/collections/maple-stroopwafels</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
   <url><loc>https://mapleterroir.com/collections/tea-coffee</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
   <url><loc>https://mapleterroir.com/collections/cookies</loc><lastmod>2026-12-14</lastmod><priority>0.8</priority></url>
   <url><loc>https://mapleterroir.com/collections/chocolates</loc><lastmod>2026-11-09</lastmod><priority>0.8</priority></url>
@@ -75,10 +75,10 @@
   <url><loc>https://mapleterroir.com/products/maple-extravaganza-gift-set</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/products/matcha-green-tea-maple-stroopwafels-caddy</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/products/organic-first-tap-nouveau-limited-edition-pure-maple-syrup-limited-edition</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
-  <url><loc>https://mapleterroir.com/products/wild-blueberry-maple-stroopwafels-caddy</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
-  <url><loc>https://mapleterroir.com/products/strawberry-cream-maple-stroopwafels-caddy</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mapleterroir.com/products/wild-blueberry-maple-stroopwafels-caddy</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mapleterroir.com/products/strawberry-cream-maple-stroopwafels-caddy</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/products/cocoa-chocolate-maple-stroopwafels-caddy</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
-  <url><loc>https://mapleterroir.com/products/pure-maple-syrup-stroopwafels-caddy</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mapleterroir.com/products/pure-maple-syrup-stroopwafels-caddy</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/products/pure-maple-syrup-jug-100ml</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/products/maple-leaf-mini-shortbread-cookies</loc><lastmod>2026-11-09</lastmod><priority>0.7</priority></url>
   <url><loc>https://mapleterroir.com/products/maple-syrup-mini-stroopwafel</loc><lastmod>2026-11-15</lastmod><priority>0.7</priority></url>
@@ -181,11 +181,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mapleterroir.com/compare/</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://mapleterroir.com/recipes/</loc>
     <lastmod>2026-11-23</lastmod>
     <priority>0.7</priority>
@@ -201,23 +196,13 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mapleterroir.com/compare/maple-terroir-vs-escuminac</loc>
-    <lastmod>2026-11-25</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mapleterroir.com/compare/maple-terroir-vs-jakemans</loc>
-    <lastmod>2026-11-30</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://mapleterroir.com/research/canadian-maple-syrup-price-index</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://mapleterroir.com/research/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -237,17 +222,12 @@
   </url>
   <url>
     <loc>https://mapleterroir.com/answers/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://mapleterroir.com/locations-we-serve/canada/gift-baskets-winnipeg</loc>
     <lastmod>2026-12-14</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://mapleterroir.com/alternatives/honey-stinger-waffles</loc>
-    <lastmod>2026-11-22</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -372,7 +352,7 @@
   </url>
   <url>
     <loc>https://mapleterroir.com/blog/best-stroopwafels-canada</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
