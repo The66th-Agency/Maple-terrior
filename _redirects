@@ -153,6 +153,10 @@
 /products/blueberry-ceylon-tea               /products/maple-ceylon-tea   301
 /products/hello-kitty-maple-cream-cookies    /collections/cookies         301
 
+# Recipe address without the trademark (Liam, December 26, 2026: soften, do not take down)
+/blog/stroopwafel-mcflurry-recipe            /blog/stroopwafel-ice-cream-recipe   301
+/blog/stroopwafel-mcflurry-recipe.html       /blog/stroopwafel-ice-cream-recipe   301
+
 # ── Section 2: wildcard rules (dynamic, limit 100) ──────────────────────────
 # Shopify checkout/account passthrough (mapleterroir.com serves static files,
 # so /cart/* and /checkout/* must go to Shopify or checkout 404s), Shopify-owned
